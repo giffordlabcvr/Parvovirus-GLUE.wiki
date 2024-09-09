@@ -1,5 +1,3 @@
-This is Parvovirus-GLUE, a [GLUE](http://glue-tools.cvr.gla.ac.uk/) project developed to support comparative genomic and evolutionary analysis of parvoviruses (family [Parvoviridae](https://www.sciencedirect.com/science/article/pii/S0065352718300575)).
-
 The parvoviruses are a diverse group of small, non-enveloped DNA viruses that infect an extremely broad range of animal species. The parvovirus family includes numerous [pathogens of humans](https://www.cdc.gov/parvovirusb19/) and [domesticated animals](https://www.vet.cornell.edu/departments-centers-and-institutes/baker-institute/our-research/canine-parvovirus).
 
 However, parvoviruses are also being developed as next-generation therapeutic tools - for example, rodent protoparvoviruses are promising anticancer agents that show natural oncotropism and oncolytic properties, while adeno-associated viruses (AAVs) have been successfully adapted as gene therapy vectors and are leading candidates for the further development of human gene therapy.
