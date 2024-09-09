@@ -1,6 +1,6 @@
 ## Overview & Installation
 
-1. **[Home](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki)**
+1. **[Home](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Installation]]**
