@@ -1,4 +1,4 @@
-For all officially recognized parvoviral genera, we defined a 'master' reference sequence, as follows:
+A 'master' reference sequence was defined for all all officially recognized parvoviral genera.
 
 #### **Parvovirinae**
 
