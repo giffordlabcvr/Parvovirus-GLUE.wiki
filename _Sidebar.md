@@ -7,6 +7,7 @@
 
 ## Components
 
-1. **[[Genome-Features]]**
-2. **[[Sequence-Data]]**
-3. **[[Reference-Sequences]]**
+1. **[[Database-Schema-Extensions]]**
+2. **[[Genome-Features]]**
+3. **[[Sequence-Data]]**
+4. **[[Reference-Sequences]]**
