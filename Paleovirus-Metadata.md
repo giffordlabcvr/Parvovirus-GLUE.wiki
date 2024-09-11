@@ -1,4 +1,4 @@
-Raw data in tabular format can be found at the following links/directories:
+Tabular data summarising EPV loci can be found at the following links/directories:
 
 1. [Amdoparvoviruses](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/tabular/eve/parvovirinae/epv-amdo-refseqs-side-data.tsv)
 2. [Erythyroparvoviruses](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/tabular/eve/parvovirinae/epv-erythro-refseqs-side-data.tsv)
