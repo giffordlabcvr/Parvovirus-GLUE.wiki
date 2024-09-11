@@ -1,13 +1,5 @@
-EVE sequences were recovered from whole genome sequence (WGS) assemblies via **database-integrated genome screening (DIGS)** using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/).
+The paleovirus component of Parvovirus-GLUE extends GLUE's [core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) to allow the capture of EVE-specific data. These schema extensions are defined in [this file](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/glue/build/core/parvoSchemaExtensions.glue) and comprise two additional table: 'locus_data' and 'refcon_data'. Both tables are linked to the main 'sequence' table via the 'sequenceID' field.
 
-All data pertaining to this screen are included in this repository.
+The 'locus_data' table contains EVE locus information: e.g. species, assembly, scaffold, location coordinates.
 
-- The complete list of **vertebrate** genomes screened can be found [**here**](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/digs/vertebrate-genomes-screened.csv).
-
-- The complete list of **invertebrate** genomes screened can be found [**here**](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/digs/invertebrate-genomes-screened.csv).
-
-- The set of **parvovirus** polypeptide sequences used as probes can be found [**here**](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/digs/digs-probes-parvo.faa).
-
-- The final set of **parvovirus** and **EPV** polypeptide sequences used as references can be found [**here**](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/digs/digs-reference-library/digs-reference-library-aa.fasta).
-
-- Input parameters for screening using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/) can be found [**here**](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/digs/epv-screen-digs.ctl).
+The 'refcon_data' table contains summary information for individual EVE insertions. It refers to the reference sequences constructed to represent each insertion, which reflect our best efforts to reconstruct progenitor virus sequences as they might have looked when they initially integrated into the germline of ancestral species.
