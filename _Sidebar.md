@@ -8,9 +8,9 @@
 ## Components
 
 1. **[[Database-Schema-Extensions]]**
-2. **[[Genome-Features]]**
-3. **[[Sequence-Data]]**
-4. **[[Reference-Sequences]]**
+2. **[[Genome Features]]**
+3. **[[Sequence Data]]**
+4. **[[Reference Sequences]]**
 
 ## Paleovirus Project
 
