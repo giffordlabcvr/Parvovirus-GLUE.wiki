@@ -41,7 +41,3 @@ Nomenclature for endogenous retrovirus (ERV) loci.
 Gloria Arriagada and RJ Gifford **(2014)**  
 Parvovirus-derived endogenous viral elements in two South American rodent genomes.  
 *J. Virol.* [view](http://jvi.asm.org/content/88/20/12158.long)  
-
-Katzourakis A. and RJ. Gifford **(2010)**  
-Endogenous viral elements in animal genomes.  
-*PLoS Genetics* [view](http://www.plosgenetics.org/article/info:doi/10.1371/journal.pgen.1001191)
