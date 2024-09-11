@@ -6,7 +6,7 @@ Tabular data summarising EPV loci can be found at the following links/directorie
 4. [Protoparvoviruses](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/tabular/eve/parvovirinae/epv-proto-refseqs-side-data.tsv)
 5. [Ichthamaparvoviruses](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/tabular/eve/hamaparvovirinae/epv-ichthama-refseqs-side-data.tsv)
 
-Nucleotide level data in FASTA format (individual files) can be found at the following links/directories:
+Consensus/reference nucleotide sequences (FASTA format) for EPV loci can be found at the following links/directories:
 
 1. [Amdoparvoviruses](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/master/sources/genus/amdo/fasta-refseqs-amdo-epv)
 2. [Erythyroparvoviruses](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/sources/genus/erythro/fasta-refseqs-erythro-epv)
