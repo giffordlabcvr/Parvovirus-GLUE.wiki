@@ -20,18 +20,6 @@ The 'sequence' table of GLUE's core schema was extended to include the following
 
 A custom table was defined to capture isolate-associated information, as follows:
 
-
-    create field isolate VARCHAR 100
-    create field host_sci_name VARCHAR 100
-    create field sample_date DATE
-    create field place_sampled VARCHAR 100
-    create field country_iso VARCHAR
-    create field country VARCHAR 200
-    create field collection_year INTEGER 
-    create field collection_month VARCHAR
-    create field collection_month_day INTEGER
-
-
 | Parameter            | Type      | Definition                                      |
 |----------------------|-----------|-------------------------------------------------|
 | *isolate*            | VARCHAR   | Name of the isolate                             |
