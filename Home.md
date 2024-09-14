@@ -19,6 +19,11 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 
 ### Getting Started
 
+To begin using Parvovirus-GLUE for comparative genomic analysis, follow these steps:
+
+1. **Install GLUE** First, install the GLUE software framework, which forms the backbone of Parvovirus-GLUE. You can either opt for a native installation or use Docker, depending on your preferences and system setup.
+2. **Download and Import the Core Project** Once GLUE is installed, download the Parvovirus-GLUE core project, which contains the essential parvovirus sequences, annotations, and alignment data. After downloading, import the core project into GLUE to start working with the data.
+3. **Optionally Build Project Extensions**  Parvovirus-GLUE can be extended with additional datasets and analysis tools. For example, you can add the Parvovirus-GLUE-EVE extension, which integrates endogenous viral element (EVE) sequences derived from parvoviruses, enabling the exploration of viral elements embedded in host genomes.
 
 
 
