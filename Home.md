@@ -1,3 +1,5 @@
+<img src="md/parvovirus-header.png" align="right" alt="" />
+
 Welcome to the Parvovirus-GLUE wiki!
 
 ### Project Overview
