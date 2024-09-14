@@ -7,10 +7,11 @@
 
 ## Core Project
 
-1. **[[Schema Extensions]]**
-2. **[[Genome Features]]**
-3. **[[Sequence Data]]**
-4. **[[Reference Sequences]]**
+1. **[[Overview]]**
+2. **[[Schema Extensions]]**
+3. **[[Genome Features]]**
+4. **[[Sequence Data]]**
+5. **[[Reference Sequences]]**
 
 ## Paleovirus Project
 
