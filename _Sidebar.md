@@ -23,7 +23,7 @@
 2. **[Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Sequences)**
 3. **[Reference Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
 4. **[Metadata](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Metadata)**
-5. **[[Paleovirus MSAs]]**
-6. **[[Paleovirus Nomenclature]]**
-7. **[[Paleovirus Phylogenies]]**
-8. **[[Paleovirus Publications]]**
+5. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-MSAs)**
+6. **[Nomenclature](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Nomenclature)**
+7. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Phylogenies)**
+8. **[Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Publications)**
