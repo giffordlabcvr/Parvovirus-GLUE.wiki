@@ -1,6 +1,6 @@
 At the core of each GLUE project is a relational database with an extensible schema. Parvovirus-GLUE extends GLUE's core schema with additional tables and data fields. These extensions are defined **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoSchemaExtensions.glue)**.
 
-The 'sequence' table of GLUE's core schema was extended to include the following additional fields:
+The **sequence** table of GLUE's core schema was extended to include the following additional fields:
 
 | Parameter            | Type      | Definition                                      |
 |----------------------|-----------|-------------------------------------------------|
