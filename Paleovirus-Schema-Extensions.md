@@ -1,4 +1,4 @@
-The paleovirus component of Parvovirus-GLUE extends GLUE's [core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) to allow the capture of EVE-specific data. These schema extensions are defined in [this file](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/glue/build/core/parvoSchemaExtensions.glue) and comprise two additional table: 'locus_data' and 'refcon_data'. Both tables are linked to the main 'sequence' table via the 'sequenceID' field.
+The paleovirus component of Parvovirus-GLUE extends GLUE's [core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) to allow the capture of EVE-specific data. These schema extensions are defined in [this file](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/main/glue/build/core/parvoSchemaExtensionsPaleovirus.glue) and comprise two additional table: 'locus_data' and 'refcon_data'. Both tables are linked to the main 'sequence' table via the 'sequenceID' field.
 
 The 'locus_data' table contains EVE locus information: e.g. species, assembly, scaffold, location coordinates.
 
