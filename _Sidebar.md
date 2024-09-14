@@ -5,17 +5,12 @@
 3. **[[Requirements]]**
 4. **[[Installation]]**
 
+## Core Project
 
-## Database Schema Extensions
-
-1. **[[Core Project Extensions]]**
-2. **[[Paleovirus Schema Extensions]]**
-
-## Components
-
-1. **[[Genome Features]]**
-2. **[[Sequence Data]]**
-3. **[[Reference Sequences]]**
+1. **[[Schema Extensions]]**
+2. **[[Genome Features]]**
+3. **[[Sequence Data]]**
+4. **[[Reference Sequences]]**
 
 ## Paleovirus Project
 
