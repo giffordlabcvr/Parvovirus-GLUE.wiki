@@ -1,4 +1,4 @@
-<img src="./images/parvovirus-header.png" align="right" alt="" />
+<img src="./images/parvovirus-header.jpg" align="right" alt="" />
 
 Welcome to the Parvovirus-GLUE wiki!
 
