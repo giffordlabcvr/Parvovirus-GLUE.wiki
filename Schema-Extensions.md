@@ -9,11 +9,8 @@ The 'sequence' table of GLUE's core schema was extended to include the following
 | *gb_create_date*     | GenBank   | GenBank creation date of the sequence           |
 | *gb_update_date*     | VARCHAR   | Date of most recent GenBank update              |
 | *subfamily*          | VARCHAR   | Taxonomy - virus subfamily                      |
-| *supergenus*         | VARCHAR   | Taxonomy - virus supergenus (proposed)          |
 | *genus*              | VARCHAR   | Taxonomy - virus genus                          |
 | *clade*              | VARCHAR   | Taxonomy - virus clade                          |
-| *isolate_name*       | VARCHAR   | Name of the virus isolate this sequence is derived from |
-| *isolation_host*     | VARCHAR   | Species (Latin binomial) virus was isolated from |
 | *length*             | INTEGER   | Length of the sequence                          |
 | *pubmed_id*          | INTEGER   | PubMed ID of manuscript associated with GenBank entry |
 
