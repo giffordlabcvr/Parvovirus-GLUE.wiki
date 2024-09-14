@@ -20,10 +20,11 @@
 ## Paleovirus Project
 
 1. **[Background](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Background)**
-2. **[Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Sequences)**
-3. **[Reference Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
-4. **[Metadata](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Metadata)**
-5. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-MSAs)**
-6. **[Nomenclature](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Nomenclature)**
-7. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Phylogenies)**
-8. **[Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Publications)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Schema-Extensions)** 
+3. **[Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Sequences)**
+4. **[Reference Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
+5. **[Metadata](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Metadata)**
+6. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-MSAs)**
+7. **[Nomenclature](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Nomenclature)**
+8. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Phylogenies)**
+9. **[Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Publications)**
