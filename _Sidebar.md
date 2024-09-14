@@ -19,8 +19,8 @@
 
 ## Paleovirus Project
 
-1. **[[Paleovirus Background]]**
-2. **[[Paleovirus Sequences]]**
+1. **[Background](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Background)**
+2. **[Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Sequences)**
 3. **[[Paleovirus Reference Sequences]]**
 4. **[[Paleovirus Metadata]]**
 5. **[[Paleovirus MSAs]]**
