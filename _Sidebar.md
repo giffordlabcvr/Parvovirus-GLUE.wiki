@@ -13,6 +13,15 @@
 4. **[[Sequence Data]]**
 5. **[[Reference Sequences]]**
 
+## Genus Extension Projects
+
+1. **[Overview](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Extension-Projects-Overview)**
+2. **[[Schema Extensions]]**
+3. **[[Genome Features]]**
+4. **[[Sequence Data]]**
+5. **[[Reference Sequences]]**
+
+
 ## Paleovirus Project
 
 1. **[Background](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Background)**
