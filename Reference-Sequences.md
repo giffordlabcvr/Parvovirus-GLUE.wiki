@@ -1,4 +1,4 @@
-A 'master' reference sequence was defined for all all officially recognized parvoviral genera.
+In the core project, a single 'master' reference sequence has been defined to represent each parvoviral genus recognized by the [ICTV](https://ictv.global/report_9th/ssDNA/Parvoviridae).
 
 - **_Protoparvovirus_**: Carnivore protoparvovirus 1 ([**NC_001539**](https://www.ncbi.nlm.nih.gov/nuccore/NC_001539))
 - **_Aveparvovirus_**: Chicken parvovirus ([**NC_024452**](https://www.ncbi.nlm.nih.gov/nuccore/NC_024452))
