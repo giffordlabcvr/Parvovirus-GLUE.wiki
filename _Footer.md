@@ -1,1 +1,0 @@
-<img src="./images/parvovirus-header.jpg" align="right" alt="" />
