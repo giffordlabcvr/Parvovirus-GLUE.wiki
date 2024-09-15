@@ -1,5 +1,7 @@
 At the core of each GLUE project is a relational database with an extensible schema. Parvovirus-GLUE extends GLUE's core schema with additional tables and data fields. These extensions are defined **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoSchemaExtensions.glue)**.
 
+### Sequence table extensions
+
 The **sequence** table of GLUE's core schema was extended to include the following additional fields:
 
 | Parameter            | Type      | Definition                                      |
@@ -14,6 +16,8 @@ The **sequence** table of GLUE's core schema was extended to include the followi
 | *length*             | INTEGER   | Length of the sequence                          |
 | *pubmed_id*          | INTEGER   | PubMed ID of manuscript associated with GenBank entry |
 
+
+### Isolate table
 
 A custom table was defined to capture isolate-associated information, as follows:
 
