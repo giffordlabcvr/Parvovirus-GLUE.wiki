@@ -8,4 +8,4 @@ Some species and genera encode additional polypeptide gene products adjacent to 
 
 The genome is flanked at the 3' and 5' ends by palindromic **inverted terminal repeat (ITR)** sequences that are the only *cis* elements required for replication.
 
-**Parvovirus-GLUE** defines a [**standard set of genome features**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoFeatures.glue) for parvoviruses and **[defines the locations](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue)** of these genome features on genus master **[[reference sequences]]**.
+**Parvovirus-GLUE** defines a [**standard set of genome features**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoFeatures.glue) for parvoviruses and **[defines the locations](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue)** of these genome features on **genus master [[reference sequences]]**.
