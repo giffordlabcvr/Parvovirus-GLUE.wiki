@@ -2,10 +2,27 @@
 
 2. **Download the Parvovirus-GLUE Repository** Clone or download the Parvovirus-GLUE repository from the appropriate source.
 
-3. **Load the Prebuilt Database** A prebuilt version of the Parvovirus-GLUE database is available in the repository, so you don’t need to build it locally. To load this database into your local MySQL system, use the following command, adjusting it to match your MySQL installation:
+3. **Load the Prebuilt Database** A prebuilt version of the Parvovirus-GLUE database is available in the repository, so you don’t need to build it locally. To load this database into your local MySQL system, use the following commands, adjusting to match your MySQL installation:
 
 ```
-gunzip -c parvovirus_glue.sql.gz | /usr/local/mysql/bin/mysql --user=gluetools --password=glue12345 GLUE_TOOLS
+   gunzip parvovirus_glue.sql.gz
+   
+   /usr/local/mysql/bin/mysql  --user=gluetools --password=glue12345 GLUE_TOOLS < parvovirus_glue.sql
+```
+
+Once you have done this, start the GLUE command line interpreter and check to see if the project is there.
+
+```
+Mode path: /
+GLUE> list project 
++==============+=====================================+
+|     name     |             description             |
++==============+=====================================+
+| parvoviridae | A GLUE project for the Parvoviridae |
++==============+=====================================+
+Projects found: 1
+Mode path: /
+GLUE> 
 ```
 
 If you prefer to build the project locally from scratch, follow these steps:
