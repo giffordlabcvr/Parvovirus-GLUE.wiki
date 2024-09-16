@@ -1,3 +1,3 @@
-The core project in Parvovirus-GLUE provides a minimal set of essential data components for performing comparative analysis.
+The Parvovirus-GLUE **core project** provides a minimal set of essential data components for performing comparative analysis.
 
 The data items included in the core project are: (i) a set of parvovirus genome feature definitions covering all genera; (ii) an annotated reference genome sequence for each parvovirus genus (i.e. one species per genus); (iii) a hierarchically arranged set of multiple sequence alignments (MSAs) representing sequence homology among parvovirus reference sequences. 
