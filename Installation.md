@@ -1,3 +1,5 @@
+### Native Installation
+
 1. **Install GLUE Software Framework**  If you haven't installed GLUE yet, follow the [GLUE installation instructions](http://glue-tools.cvr.gla.ac.uk/#/installation) on the GLUE website.
 
 2. **Download the Parvovirus-GLUE Repository** Clone or download the Parvovirus-GLUE repository.
