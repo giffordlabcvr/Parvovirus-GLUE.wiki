@@ -7,7 +7,7 @@
 
 ## Core Project
 
-1. **[[Overview]](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Project-Overview)**
+1. **[Overview](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Project-Overview)**
 2. **[[Schema Extensions]]**
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
