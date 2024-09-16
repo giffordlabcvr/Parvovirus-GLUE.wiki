@@ -12,6 +12,7 @@
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
 5. **[[Reference Sequences]]**
+6. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Multiple-Sequence-Alignments)**
 
 ## Genus Extension Projects
 
