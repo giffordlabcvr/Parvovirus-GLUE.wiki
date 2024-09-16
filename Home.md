@@ -2,9 +2,9 @@ Welcome to the Parvovirus-GLUE wiki!
 
 ### Project Overview
 
-Parvovirus-GLUE is a specialized resource designed to support the  support comparative genomic and evolutionary analysis of [parvoviruses](https://www.sciencedirect.com/science/article/pii/S0065352718300575), developed using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) framework.
+Parvovirus-GLUE is a specialized resource designed to support the comparative analysis of [parvovirus](https://www.sciencedirect.com/science/article/pii/S0065352718300575) genomes.
 
-Parvovirus-GLUE is a specialized resource designed to support the comparative analysis of parvovirus genomes. Parvoviruses are a diverse group of small DNA viruses that infect a wide range of species, including humans and animals. While many parvoviruses are significant pathogens, some are also being developed for therapeutic purposes.
+Parvoviruses are a diverse group of small DNA viruses that infect a wide range of species, including humans and animals. While many parvoviruses are significant pathogens, some are also being developed for therapeutic purposes.
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Parvovirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
