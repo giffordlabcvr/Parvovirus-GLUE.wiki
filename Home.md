@@ -1,4 +1,4 @@
-Welcome to the Parvovirus-GLUE wiki!
+Welcome to the Parvovirus-GLUE User Guide!
 
 ### Project Overview
 
