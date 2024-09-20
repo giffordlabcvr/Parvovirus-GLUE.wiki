@@ -40,4 +40,11 @@ If you prefer to build the project locally from scratch, follow these steps:
    GLUE> run file buildCoreProject.glue
 ```
 
+4. **Build Genus-Level Extension Projects**: To incorporate a more extensive set of species run the following command:
+
+```
+Mode path: /
+GLUE> run file buildGenusLevelProjects.glue
+```
+
 The prebuilt database allows for quick setup, while the local build process allows for more customization.
