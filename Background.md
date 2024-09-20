@@ -6,4 +6,4 @@ Beyond their role as pathogens, parvoviruses are also emerging as **next-generat
 
 The **GLUE** software framework provides an extensible platform for implementing computational genomic analysis of viruses in an efficient, standardised and reproducible way. GLUE projects not only integrate key data items such as sequences, alignments, and genome feature annotations, but also establish complex semantic links between these data items using a relational database. This structure prepares sequences and their associated data for computational analysis, minimizing the need for labor-intensive pre-processing and ensuring streamlined workflows.
 
-**Parvovirus-GLUE** is a dedicated resource built within this framework, designed to facilitate comparative analysis of parvovirus genomes, providing researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment.
+**Parvovirus-GLUE** is a dedicated resource built within this framework, designed to facilitate comparative analysis of parvovirus genomes. 
