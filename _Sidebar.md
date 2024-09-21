@@ -16,11 +16,11 @@
 
 ## Genus Extension Projects
 
-1. **[Amdoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus Amdoparvovirus Project Overview)**
-2. **[Dependoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus Dependoparvovirus Project Overview)**
-3. **[Erythroparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus Erythroparvovirus Project Overview)**
-4. **[Protoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus Protoparvovirus Project Overview)**
-5. **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus Aveparvovirus Project-Overview)**
+1. **[Amdoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Amdoparvovirus-Project-Overview)**
+2. **[Dependoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Dependoparvovirus-Project-Overview)**
+3. **[Erythroparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Erythroparvovirus Project-Overview)**
+4. **[Protoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Protoparvovirus-Project-Overview)**
+5. **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Aveparvovirus-Project-Overview)**
 
 
 ## Paleovirus Project
