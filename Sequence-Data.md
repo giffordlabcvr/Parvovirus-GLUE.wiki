@@ -1,15 +1,37 @@
-The sequence data in this project are organised into multiple distinct sources. Each source contains data in either GenBank XML or plain FASTA format. The type of data is indicated by the name of the source (all GenBank XML sources contain 'ncbi' in the name).
+In the core project, a single 'master' reference sequence has been defined to represent each parvoviral genus recognized by the [ICTV](https://ictv.global/report_9th/ssDNA/Parvoviridae).
 
-The following NCBI-derived sources are included in the project:
+#### **Subfamily Parvovirinae**
 
-- [**ncbi-refseqs**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/sources/core/ncbi-refseqs): Core project master reference sequences (one per parvovirus genus)
-- [**ncbi-refseqs-amdo**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/sources/genus/amdo/ncbi-refseqs-amdo): Amdoparvovirus
-- [**ncbi-refseqs-proto**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/sources/genus/proto/ncbi-refseqs-proto): Protoparvovirus
-- [**ncbi-refseqs-boca**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/sources/genus/boca/ncbi-refseqs-boca): Bocaparvovirus
-- [**ncbi-refseqs-ave**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/sources/genus/ave/ncbi-refseqs-ave): Aveparvovirus
-- [**ncbi-refseqs-tetra**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/sources/genus/tetra/ncbi-refseqs-tetra): Tetraparvovirus
-- [**ncbi-refseqs-copi**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/sources/genus/copi/ncbi-refseqs-copi): Copiparvovirus
-- [**ncbi-refseqs-erythro**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/sources/genus/erythro/ncbi-refseqs-erythro): Erythroparvovirus
-- [**ncbi-refseqs-dependo**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/sources/genus/dependo/ncbi-refseqs-dependo): Dependoparvovirus
+- **_Protoparvovirus_**: Carnivore protoparvovirus 1 ([**NC_001539**](https://www.ncbi.nlm.nih.gov/nuccore/NC_001539))
+- **_Aveparvovirus_**: Chicken parvovirus ([**NC_024452**](https://www.ncbi.nlm.nih.gov/nuccore/NC_024452))
+- **_Amdoparvovirus_**: Carnivore amdoparvovirus 1 ([**NC_001662**](https://www.ncbi.nlm.nih.gov/nuccore/NC_001662))
+- **_Erythroparvovirus_**: Human parvovirus B19 ([**NC_000883**](https://www.ncbi.nlm.nih.gov/nuccore/NC_000883))
+- **_Dependoparvovirus_**: Adeno-associated virus 2 ([**NC_001401**](https://www.ncbi.nlm.nih.gov/nuccore/NC_001401))
+- **_Copiparvovirus_**: Bovine parvovirus 2 ([**NC_006259**](https://www.ncbi.nlm.nih.gov/nuccore/NC_006259)) Bovine parvovirus 2
+- **_Bocaparvovirus_**: Bovine parvovirus ([**NC_001540**](https://www.ncbi.nlm.nih.gov/nuccore/NC_001540))
+- **_Tetraparvovirus_**: Human parvovirus 4 ([**NC_007018**](https://www.ncbi.nlm.nih.gov/nuccore/NC_007018))
+- **_Artiparvovirus_**: Artibeus jamaicensis parvovirus 1 ([**NC_016752**](https://www.ncbi.nlm.nih.gov/nuccore/NC_016752))
 
-GenBank XML files are imported into this project directly from [NCBI GenBank](https://www.ncbi.nlm.nih.gov/genbank/) using [an appropriately configured version](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/modules/core/parvoGenbankXmlPopulator.xml) of GLUE's 'GenBankPopulator' module and are uniquely identified within this project by their GenBank accession numbers.
+#### **Subfamily Hamaparvovirinae**
+
+- **_Chaphamaparvovirus_**: Porcine parvovirus 7 ([**NC_040562**](https://www.ncbi.nlm.nih.gov/nuccore/NC_040562))
+- **_Ichthamaparvovirus_**: Syngnathus scovelli chapparvovirus ([**MN049932**](https://www.ncbi.nlm.nih.gov/nuccore/MN049932))
+- **_Brevidensoparvovirus_**: Aedes albopictus densovirus 2 ([**NC_004285**](https://www.ncbi.nlm.nih.gov/nuccore/NC_004285))
+- **_Penstyldensoparvovirus_**: Infectious hypodermal and hematopoietic necrosis virus ([**NC_002190**](https://www.ncbi.nlm.nih.gov/nuccore/NC_002190))
+
+#### **Subfamily Densoparvovirinae**
+
+- **_Ambidensovirus_**: Junonia coenia densovirus ([**NC_004284**](https://www.ncbi.nlm.nih.gov/nuccore/NC_004284))
+- **_Aquambidensovirus_**: Asteroid aquambidensovirus 1 ([**NC_038532**](https://www.ncbi.nlm.nih.gov/nuccore/NC_038532))
+- **_Blattambidensovirus_**: Blattodean blattambidensovirus 1 ([**NC_005041**](https://www.ncbi.nlm.nih.gov/nuccore/NC_005041))
+- **_Diciambidensovirus_**: Hemipteran diciambidensovirus 1 ([**NC_030296**](https://www.ncbi.nlm.nih.gov/nuccore/NC_030296))
+- **_Hemiambidensovirus_**: Dysaphis plantaginea densovirus ([**NC_034532**](https://www.ncbi.nlm.nih.gov/nuccore/NC_034532))
+- **_Iteradensoparvovirus_**: Lepidopteran iteradensovirus 1 ([**NC_003346**](https://www.ncbi.nlm.nih.gov/nuccore/NC_003346))
+- **_Miniambidensovirus_**: Orthopteran miniambidensovirus 1 ([**NC_022564**](https://www.ncbi.nlm.nih.gov/nuccore/NC_022564))
+- **_Muscambidensovirus_**: Haematobia irritans densovirus ([**MK643151**](https://www.ncbi.nlm.nih.gov/nuccore/MK643151))
+- **_Pefuambidensovirus_**: Blattodean pefuambidensovirus 1 ([**NC_000936**](https://www.ncbi.nlm.nih.gov/nuccore/NC_000936))
+- **_Protoambidensovirus_**: Dipteran protoambidensovirus 1 ([**MK722617**](https://www.ncbi.nlm.nih.gov/nuccore/MK722617))
+- **_Scindoambidensovirus_**: Hemipteran scindoambidensovirus 1 ([**NC_004289**](https://www.ncbi.nlm.nih.gov/nuccore/NC_004289))
+
+We explicitly defined the locations of genome features on master reference sequences ([**see here**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue)).
+
