@@ -13,7 +13,7 @@
 4. **[[Sequence Data]]**
 5. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Multiple-Sequence-Alignments)**
 
-## Genus Extension Projects
+## Genus-Level Extension Data
 
 1. **[Amdoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Amdoparvovirus-Project-Overview)**
 2. **[Dependoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Dependoparvovirus-Project-Overview)**
