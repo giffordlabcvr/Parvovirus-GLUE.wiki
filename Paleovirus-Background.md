@@ -13,18 +13,18 @@ Whole genome sequencing has revealed that DNA sequences derived from parvoviruse
 
 ### What the Parvovirus-GLUE EVE Extension Offers:
 
-The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-EVE)** project is designed to provide a comprehensive and accessible resource for the analysis of eHBV sequences. Key features include:
+The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-EVE)** project is designed to provide a comprehensive and accessible resource for the analysis of EPV sequences. Key features include:
 
 - **GLUE Framework Integration:** As part of the Parvovirus-GLUE project, the information contained in this repository can be accessed via GLUE's command layer, minimizing the need for labor-intensive pre-processing and enabling streamlined workflows.
 
-- **Standardized Nomenclature:** A consistent naming system for eHBV loci to ensure clarity and interoperability across studies.
+- **Standardized Nomenclature:** A consistent naming system for EPV loci to ensure clarity and interoperability across studies.
   
-- **Genomic Mapping:** A detailed map showing the precise genomic locations of all known eHBV loci in published whole genome sequence assemblies, aiding in comparative genomic studies.
+- **Genomic Mapping:** A detailed map showing the precise genomic locations of all known EPV loci in published whole genome sequence assemblies, aiding in comparative genomic studies.
 
-- **Paleovirus Consensus Genomes:** Annotated consensus genomes for the ancient parvoviruses that gave rise to the eHBVs, offering a reconstructed view of these viral ancestors.
+- **Paleovirus Consensus Genomes:** Annotated consensus genomes for the ancient parvoviruses that gave rise to the EPVs, offering a reconstructed view of these viral ancestors.
 
-- **Sequence Alignments:** Pre-aligned eHBV sequences and modern parvovirus genomes to facilitate comparative analysis.
+- **Sequence Alignments:** Pre-aligned EPV sequences and modern parvovirus genomes to facilitate comparative analysis.
 
-- **Evolutionary Phylogenies:** Phylogenetic trees illustrating the evolutionary relationships between eHBV sequences and extant parvoviruses, shedding light on the long-term co-evolution of these viruses with their hosts.
+- **Evolutionary Phylogenies:** Phylogenetic trees illustrating the evolutionary relationships between EPV sequences and extant parvoviruses, shedding light on the long-term co-evolution of these viruses with their hosts.
 
 
