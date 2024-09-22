@@ -15,3 +15,9 @@ Tabular data summarising amdoparvovirus species reference sequences can be found
 ### Multiple Sequence Alignments
 
 Multiple sequence alignments (MSAs) spanning complete amdoparvovirus genomes can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/alignments/internal/genus/parvovirinae/amdo/amdo-genome.aln.fna)**.
+
+### Phylogenies
+
+* **[Rep 78 tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/trees/genus-level/amdo-root-rep78.export_nucs-MidpointRerooted.tree.pdf)**
+
+* **[VP1 tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/trees/genus-level/amdo-root-vp1.export_nucs-MidpointRerooted.tree.pdf)**
