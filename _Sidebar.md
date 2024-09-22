@@ -40,6 +40,7 @@
 
 ## Browsing & Exporting Data
 
+1. **[[Listing and paging through data tables]]**
 
 ## Alignment Operations
 
