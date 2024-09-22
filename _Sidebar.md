@@ -19,6 +19,9 @@
 2. **[Dependoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Dependoparvovirus-Extension-Data)**
 3. **[Erythroparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Erythroparvovirus-Extension-Data)**
 4. **[Protoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Protoparvovirus-Project-Overview)**
+4. **[Copiparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Copiparvovirus-Project-Overview)**
+4. **[Bocaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Bocaparvovirus-Project-Overview)**
+
 5. **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Aveparvovirus-Project-Overview)**
 
 
