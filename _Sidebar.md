@@ -23,7 +23,7 @@
 6. **[Tetraparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Tetraparvovirus-Project-Overview)**
 7. **[Bocaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Bocaparvovirus-Project-Overview)**
 8. **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Aveparvovirus-Project-Overview)**
-
+9. **[Chaphamaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genus-Chaphamaparvovirus-Project-Overview)**
 
 ## Paleovirus Project
 
