@@ -40,7 +40,7 @@
 
 ## Browsing & Exporting Data
 
-1. **[[Database Queries & Exporting Tables]]**
+1. **[Database Query & Export](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Database-queries)**
 2. **[[Exporting Sequences]]**
 3. **[[Exporting Alignments]]**
 
