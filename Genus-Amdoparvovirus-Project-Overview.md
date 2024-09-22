@@ -8,3 +8,4 @@ AMDV causes an immune complex-associated progressive syndrome in American mink (
 
 ### Reference Sequences
 
+Tabular data summarising amdoparvovirus species reference sequences can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/genus/amdo-refseqs-side-data.tsv)**.
