@@ -6,6 +6,8 @@ Most members of this genus cannot replicate autonomously. They require co-infect
 
 These helper-dependent **adeno-associated viruses (AAVs)** do not seem to cause disease under normal circumstances. However, the genus also includes other, autonomously replicating virus species that can cause severe disease (e.g. the autonomous waterfowl viruses). 
 
+AAVs are widely used as **gene therapy vectors**. AAVs are considered non-pathogenic and have a low immunogenic profile, making them attractive candidates for gene therapy.
+
 ### Reference Sequences
 
 Tabular data summarising dependoparvovirus species reference sequences can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/genus/dependo-refseqs-side-data.tsv)**.
