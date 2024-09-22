@@ -6,7 +6,7 @@ Human bocavirus 1 (HBoV1) was discovered in 2005 and subsequent PCR-based survey
 
 Species belonging to the *Bocaparvovirus* genus have also been detected in carnivore host species, including dogs, cats, and California sea lions, but they are most commonly reported in domestic pig herds, where multiple species appear to circulate as enteric infections with no obvious pathology.
 
-Bocaviruses package an approximately [10% larger genome](https://virologyj.biomedcentral.com/articles/10.1186/s12985-021-01677-y#ref-CR340) than AAVs. Gorilla bocavirus 1 (GBoV1) [has been suggested](https://virologyj.biomedcentral.com/articles/10.1186/s12985-021-01677-y#ref-CR341) as a gene therapy delivery vector [instead of HBoV1](https://virologyj.biomedcentral.com/articles/10.1186/s12985-021-01677-y#ref-CR342). HBoV1, which is associated with respiratory disease in humans, is valued as a gene therapy vector because of its specific tropism for the apical side of polarized human airway epithelial cells, thus, providing a therapeutic option for diseases such as cystic fibrosis.
+Bocaviruses package an approximately [10% larger genome](https://doi.org/10.1016/j.omtm.2019.01.003) than AAVs. Gorilla bocavirus 1 (GBoV1) [has been suggested](https://virologyj.biomedcentral.com/articles/10.1186/s12985-021-01677-y#ref-CR341) as a gene therapy delivery vector [instead of HBoV1](https://virologyj.biomedcentral.com/articles/10.1186/s12985-021-01677-y#ref-CR342). HBoV1, which is associated with respiratory disease in humans, is valued as a gene therapy vector because of its specific tropism for the apical side of polarized human airway epithelial cells, thus, providing a therapeutic option for diseases such as cystic fibrosis.
 
 
 ### Reference Sequences
