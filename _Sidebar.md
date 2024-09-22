@@ -40,7 +40,9 @@
 
 ## Browsing & Exporting Data
 
-1. **[[Database queries]]**
+1. **[[Database Queries & Exporting Tables]]**
+2. **[[Exporting Sequences]]**
+3. **[[Exporting Alignments]]**
 
 ## Alignment Operations
 
