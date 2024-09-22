@@ -5,11 +5,11 @@ Whole genome sequencing has revealed that DNA sequences derived from parvoviruse
 
 * **Evolution**: EVEs provide insights into the long-term evolutionary history of virus groups, which greatly influences how we understand their biology. 
 
-* **Genomics**: Some eHBVs may have, or have had, functional roles as host alleles. The prevalence of multicopy eHBV lineages in some species suggests that germline incorporation of parvovirus sequences might have significantly influenced the evolution of host genomes.
+* **Genomics**: Some EPVs may have, or have had, functional roles as host alleles. The prevalence of multicopy EPV lineages in some species suggests that germline incorporation of parvovirus sequences might have significantly influenced the evolution of host genomes.
 
-* **Virus discovery**: When new parvovirus species are identified, inclusion of EVEs in phylogenetic analyses can provide useful contextual information. Addionally, the eHBV sequences collated here can be used to exclude any potential 'false positive' hits that arise in metagenomics-driven virus discovery efforts (i.e. sequences that seem to represent new parvoviruses but in fact derive from genomic DNA).
+* **Virus discovery**: When new parvovirus species are identified, inclusion of EVEs in phylogenetic analyses can provide useful contextual information. Addionally, the EPV sequences collated here can be used to exclude any potential 'false positive' hits that arise in metagenomics-driven virus discovery efforts (i.e. sequences that seem to represent new parvoviruses but in fact derive from genomic DNA).
 
-* **EVE discovery**: Using the eHBV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel eHBV elements.
+* **EVE discovery**: Using the EPV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel EPV elements.
 
 ### What the Parvovirus-GLUE EVE Extension Offers:
 
