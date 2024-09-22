@@ -21,26 +21,33 @@ Thus, the **sequence** table of GLUE's core schema was extended to include the f
 
 A custom table was defined to capture reference/consensus sequence-associated information, as follows:
 
-| Parameter            | Type      | Definition                                      |
-|----------------------|-----------|-------------------------------------------------|
-| *reftype*            | VARCHAR   | Type of reference (e.g., consensus or reference sequence) |
-| *host_group_taxlevel* | VARCHAR  | Taxonomic level of the host group (e.g., genus, species) |
-| *host_group_name*    | VARCHAR   | Scientific name of the host group                |
-| *host_group_common_name* | VARCHAR | Common name of the host group                   |
-| *num_copies*         | INTEGER   | Number of endogenous viral element copies        |
-| *locus_id*           | VARCHAR   | Identifier for the corresponding locus           |
+| Parameter                  | Type      | Definition                                      |
+|----------------------------|-----------|-------------------------------------------------|
+| *locus_numeric_id*          | VARCHAR   | Numeric identifier for the locus                |
+| *host_group_taxlevel*       | VARCHAR   | Taxonomic level of the host group (e.g., genus, species) |
+| *host_group_name*           | VARCHAR   | Scientific name of the host group                |
+| *num_species*               | INTEGER   | Number of species with the insertion            |
+| *nearest_upstream_orf*      | VARCHAR   | Nearest upstream open reading frame (ORF)        |
+| *nearest_downstream_orf*    | VARCHAR   | Nearest downstream open reading frame (ORF)      |
+| *human_chr*                 | VARCHAR   | Human chromosome containing the insertion        |
+| *intergenic*                | BOOLEAN   | Whether the insertion is intergenic              |
+| *intronic*                  | BOOLEAN   | Whether the insertion is intronic                |
 
 ### Locus Data table
 
-A custom table was defined to capture information associated with individual EVE loci, as follows:
+A custom table was defined to capture EFV locus-associated information, as follows:
 
-| Parameter            | Type      | Definition                                      |
-|----------------------|-----------|-------------------------------------------------|
-| *locus_id*           | VARCHAR   | Identifier for the EVE locus                    |
-| *duplicate_id*       | INTEGER   | Identifier for duplicates within the same locus |
-| *organism*           | VARCHAR   | Host organism containing the locus              |
-| *scaffold*           | VARCHAR   | Scaffold or chromosome on which the locus resides |
-| *start*              | INTEGER   | Start position of the locus on the scaffold     |
-| *end*                | INTEGER   | End position of the locus on the scaffold       |
-| *orientation*        | VARCHAR   | Orientation of the locus (plus or minus strand) |
-| *length*             | INTEGER   | Length of the locus in nucleotides              |
+| Parameter                  | Type      | Definition                                      |
+|----------------------------|-----------|-------------------------------------------------|
+| *locus_name*               | VARCHAR   | Name of the locus                               |
+| *locus_numeric_id*         | INTEGER   | Numeric identifier for the locus                |
+| *scaffold*                 | VARCHAR   | Scaffold or chromosome on which the locus resides |
+| *start_position*           | INTEGER   | Start position of the locus on the scaffold     |
+| *end_position*             | INTEGER   | End position of the locus on the scaffold       |
+| *orientation*              | VARCHAR   | Orientation of the locus (plus or minus strand) |
+| *host_sci_name*            | VARCHAR   | Scientific name of the host organism            |
+| *host_class*               | VARCHAR   | Taxonomic class of the host                     |
+| *host_genus*               | VARCHAR   | Taxonomic genus of the host                     |
+| *host_superorder*          | VARCHAR   | Taxonomic superorder of the host                |
+| *host_order*               | VARCHAR   | Taxonomic order of the host                     |
+| *host_family*              | VARCHAR   | Taxonomic family of the host                    |
