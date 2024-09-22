@@ -40,9 +40,10 @@
 
 ## Browsing & Exporting Data
 
-1. **[Database Query & Export](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Database-queries)**
+1. **[Database Query & Export](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Database-Queries)**
 2. **[[Exporting Sequences]]**
 3. **[[Exporting Alignments]]**
 
 ## Alignment Operations
-
+1. **[Mutation Frequencies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Mutation-Frequencies)**
+2. **[Motif Scanning](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Mutation-Frequencies)**
