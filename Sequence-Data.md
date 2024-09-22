@@ -1,5 +1,7 @@
 In the core project, a single 'master' reference sequence has been defined to represent each parvoviral genus recognized by the [ICTV](https://ictv.global/report_9th/ssDNA/Parvoviridae).
 
+Tabular data summarising these reference sequences can be found [here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/core/parvo-ncbi-refseqs-side-data.tsv).
+
 #### **Subfamily Parvovirinae**
 
 - **_Protoparvovirus_**: Carnivore protoparvovirus 1 ([**NC_001539**](https://www.ncbi.nlm.nih.gov/nuccore/NC_001539))
