@@ -32,11 +32,11 @@ A custom table was defined to capture reference/consensus sequence-associated in
 
 ### Locus Data table
 
-A custom table was defined to capture locus-associated information, as follows:
+A custom table was defined to capture information associated with individual EVE loci, as follows:
 
 | Parameter            | Type      | Definition                                      |
 |----------------------|-----------|-------------------------------------------------|
-| *locus_id*           | VARCHAR   | Identifier for the locus                        |
+| *locus_id*           | VARCHAR   | Identifier for the EVE locus                    |
 | *duplicate_id*       | INTEGER   | Identifier for duplicates within the same locus |
 | *organism*           | VARCHAR   | Host organism containing the locus              |
 | *scaffold*           | VARCHAR   | Scaffold or chromosome on which the locus resides |
