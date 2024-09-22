@@ -10,6 +10,16 @@ The **GLUE** software framework provides an extensible platform for implementing
 
 **Parvovirus-GLUE** is a dedicated resource built within this framework, designed to facilitate comparative analysis of parvovirus genomes. 
 
+### Advances in Parvovirus Discovery 
+
+In recent years, high-throughput sequencing and new metagenomic methods have led to the discovery of numerous novel parvovirus species. Furthermore, progress in whole genome sequencing (WGS) has revealed that DNA sequences derived from parvoviruses (and many other virus groups) are widespread within metazoan genomes. The availability of sequence data from a wide range of diverse parvovirus species provides unprecedented opportunities to utilise comparative approaches to investigate parvovirus biology. 
+
+![Parvovirus EVEs](./images/parvo-paleovirus-header.png)
+![Parvovirus EVEs](./images/parvo-paleovirus-midlevel.png)
+
+> Some of the species in **novel parvoviruses** and **endogenous parvoviral elements (EPVs)** have been identified.  
+> **Top row**, left to right: Masai giraffe (*Giraffa camelopardalis tippelskirchii*), Tasmanian devil (*Sarcophilus harrisii*), elephants (*Elephantidae*), chinchilla (*Chinchilla lanigera*).  
+> **Bottom row**, left to right: Northern fur seals (*Callorhinus ursinus*), pit vipers (*Crotalinae*), Leadbetter's possum (*Gymnobelideus leadbeateri*), Transcaucasian mole vole (*Ellobius lutescens*).
 
 ### Comparative Genomics and Parvovirus Research
 
