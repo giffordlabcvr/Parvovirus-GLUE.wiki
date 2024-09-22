@@ -6,7 +6,7 @@ Human bocavirus 1 (HBoV1) was discovered in 2005 and subsequent PCR-based survey
 
 Species belonging to the *Bocaparvovirus* genus have also been detected in carnivore host species, including dogs, cats, and California sea lions, but they are most commonly reported in domestic pig herds, where multiple species appear to circulate as enteric infections with no obvious pathology.
 
-Bocaviruses package an approximately 10% larger genome than AAVs, which may offer advantages for certain gene theapeutic platforms. HBoV1 is valued as a gene therapy vector because of its specific tropism for the apical side of polarized human airway epithelial cells, thus, providing a therapeutic option for diseases such as cystic fibrosis.
+Bocaviruses package an approximately 10% larger genome than AAVs, which may offer advantages for certain gene theapeutic platforms. HBoV1 is valued as a gene therapy vector because it has a specific tropism for the apical side of polarized human airway epithelial cells. This makes it an attractive therapeutic option for treating diseases such as cystic fibrosis.
 
 
 ### Reference Sequences
