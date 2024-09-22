@@ -30,5 +30,5 @@ A custom table was defined to capture isolate-associated information, as follows
 | *place_sampled*      | VARCHAR   | Location of sampling (state, region, or city)   |
 | *collection_year*    | INTEGER   | Year virus was isolated                         |
 | *collection_month*   | VARCHAR   | Month virus was isolated                        |
-| *collection_month_day* | VARCHAR | Day of month virus was isolated                 |
+| *collection_month_day* | INTEGER | Day of month virus was isolated                 |
 
