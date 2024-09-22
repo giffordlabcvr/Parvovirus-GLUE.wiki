@@ -5,3 +5,13 @@ Dependoparvoviruses are a genus within the subfamily Parvovirinae. They possess 
 Most members of this genus cannot replicate autonomously. They require co-infection with a helper virus, such as adenoviruses or herpesviruses, which provide essential replication factors.
 
 These helper-dependent **adeno-associated viruses (AAVs)** do not seem to cause disease under normal circumstances. However, the genus also includes other, autonomously replicating virus species that can cause severe disease (e.g. the autonomous waterfowl viruses). 
+
+### Multiple Sequence Alignments
+
+Multiple sequence alignments (MSAs) spanning complete dependoparvovirus genomes can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/alignments/internal/genus/parvovirinae/dependo/dependo-genome.aln.fna)**.
+
+### Phylogenies
+
+* **[Rep 78 tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/trees/genus-level/dependo-root-rep78.export_nucs-MidpointRerooted.tree.pdf)**
+
+* **[VP1 tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/trees/genus-level/dependo-root-vp1.export_nucs-MidpointRerooted.tree.pdf)**
