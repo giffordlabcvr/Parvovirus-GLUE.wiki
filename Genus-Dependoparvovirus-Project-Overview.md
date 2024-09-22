@@ -1,0 +1,3 @@
+Most members of this genus, hence the name, have overcome their replication being restricted to the cellular S-phase by using large DNA viruses in concurrent infection as helpers to replicate. In most *in vivo* cases the helper proved to be an adenovirus. The genus includes helper-dependent adeno-associated viruses (AAVs) as well as other, autonomously replicating virus species.
+
+Dependoparvoviruses possess a remarkably broad host spectrum encompassing all major amniote vertebrate lineages from squamate reptiles to primates. While the AAVs, are considered non-pathogenic, other dependoparvoviruses (e.g. the autonomous waterfowl viruses) can cause severe disease, such a Derzsy’s disease. 
