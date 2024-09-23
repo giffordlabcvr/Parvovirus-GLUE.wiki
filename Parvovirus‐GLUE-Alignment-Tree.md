@@ -7,3 +7,5 @@ GLUE projects have the option of using a data structure called a **constrained a
 For the highest taxonomic levels (i.e. at the root) we aligned only the most conserved regions of the genome, whereas for the lower taxonomic levels (i.e. within and below genus level) we aligned complete coding sequences. 
 
 The root alignment contains reference sequences for major clades, whereas all children of the root inherit at least one reference from their immediate parent. Thus, all alignments are linked to one another via our chosen set of master reference sequences.
+
+![Parvovirus alignment tree](./images/parvo-msa-tree.jpg) 
