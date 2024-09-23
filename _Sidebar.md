@@ -41,7 +41,7 @@
 ## Usage
 
 1. **[Introduction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Introduction)**
-2. **[Database Query & Export](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Queries)**
+2. **[Database Queries](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Queries)**
 3. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
 4. **[Alignment](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Alignment-Manipulation)**
 6. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
