@@ -36,7 +36,7 @@
 6. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-MSAs)**
 7. **[Nomenclature](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Nomenclature)**
 8. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Phylogenies)**
-9. **[Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Publications)**
+
 
 ## Usage
 
@@ -47,5 +47,7 @@
 6. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
 7. **[Motif Scanning](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Motif-Scanning)**
 
+## Reference
 
+1. **[EPV Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Publications)**
 
