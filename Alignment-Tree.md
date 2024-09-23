@@ -1,5 +1,5 @@
-Alignment Tree in GLUE
-----------------------
+The Alignment Tree Data Structure in GLUE
+-----------------------------------------
 
 ### Overview
 
