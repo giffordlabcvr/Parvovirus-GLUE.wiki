@@ -37,13 +37,15 @@
 8. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Phylogenies)**
 9. **[Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Publications)**
 
+## Usage
 
-## Browsing & Exporting Data
+1. **[Introduction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Introduction)**
+2. **[Database Query & Export](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Queries)**
+3. **[[Exporting Sequences]]**
+4. **[[Alignment Tree]]**
+5. **[[Exporting Alignments]]**
+6. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
+7. **[Motif Scanning](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Motif-Scanning)**
 
-1. **[Database Query & Export](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Database-Queries)**
-2. **[[Exporting Sequences]]**
-3. **[[Exporting Alignments]]**
 
-## Alignment Operations
-1. **[Mutation Frequencies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Mutation-Frequencies)**
-2. **[Motif Scanning](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Mutation-Frequencies)**
+
