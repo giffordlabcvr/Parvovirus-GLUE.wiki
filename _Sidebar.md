@@ -49,5 +49,5 @@
 
 ## Reference
 
-1. **[EPV Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Publications)**
+1. **[EPV Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EPV-Publications)**
 
