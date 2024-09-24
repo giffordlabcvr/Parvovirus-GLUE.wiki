@@ -10,7 +10,7 @@ The **GLUE** software framework provides an extensible platform for implementing
 
 ### Advances in Parvovirus Discovery 
 
-In recent years, high-throughput sequencing and new metagenomic methods have led to the discovery of numerous novel parvovirus species. Furthermore, progress in whole genome sequencing (WGS) has revealed that DNA sequences derived from parvoviruses are widespread within metazoan genomes. The availability of sequence data from a wide range of diverse parvovirus species provides unprecedented opportunities to utilise comparative approaches to investigate parvovirus biology. 
+In recent years, high-throughput sequencing and new metagenomic methods have led to the discovery of **numerous novel parvovirus species**. Furthermore, progress in whole genome sequencing (WGS) has revealed that DNA sequences derived from parvoviruses commonly occur in animal  genomes as **endogenous viral elements**. The availability of sequence data from a wide range of diverse parvovirus species provides unprecedented opportunities to utilise comparative approaches to investigate parvovirus biology. 
 
 ![Parvovirus EVEs](./images/parvo-paleovirus-header.png)
 ![Parvovirus EVEs](./images/parvo-paleovirus-midlevel.png)
