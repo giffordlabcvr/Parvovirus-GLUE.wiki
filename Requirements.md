@@ -6,9 +6,7 @@ The **native install** option is more complex and requires Oracle Java 1.8.0 or 
 
 The **Docker container** option requires installation of only the Docker Engine but will require the user to learn some core basic concepts if unfamiliar with the Docker environment.
 
-Specific details for both types of installation can be found in the following guide:
-
-http://glue-tools.cvr.gla.ac.uk/#/installation
+Specific details for both types of installation can be found **[here](http://glue-tools.cvr.gla.ac.uk/#/installation)**
 
 ### Example Project
 
