@@ -10,7 +10,7 @@ Specific details for both types of installation can be found **[here](http://glu
 
 ### Example Project
 
-If using GLUE for the first time, it is also recommended to build the example project to become familiar with the GLUE environment and the structure of data within a project. Details of how to access and build the example project can be found in the GLUE User Guide:
+If using GLUE for the first time, it is also recommended to build the **[example project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject)** to become familiar with the GLUE environment and the structure of data within a project. Details of how to access and build the example project can be found in the GLUE User Guide:
 
-http://glue-tools.cvr.gla.ac.uk/#/exampleProject
+
 
