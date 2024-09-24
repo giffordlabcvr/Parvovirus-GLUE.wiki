@@ -15,7 +15,7 @@ In recent years, high-throughput sequencing and new metagenomic methods have led
 ![Parvovirus EVEs](./images/parvo-paleovirus-header.png)
 ![Parvovirus EVEs](./images/parvo-paleovirus-midlevel.png)
 
-> Some of the species in **novel parvoviruses** and **endogenous parvoviral elements (EPVs)** have been identified.  
+> Some of the species in which **novel parvoviruses** and **endogenous parvoviral elements (EPVs)** have been identified.  
 > **Top row**, left to right: Masai giraffe (*Giraffa camelopardalis tippelskirchii*), Tasmanian devil (*Sarcophilus harrisii*), elephants (*Elephantidae*), chinchilla (*Chinchilla lanigera*).  
 > **Bottom row**, left to right: Northern fur seals (*Callorhinus ursinus*), pit vipers (*Crotalinae*), Leadbetter's possum (*Gymnobelideus leadbeateri*), Transcaucasian mole vole (*Ellobius lutescens*).
 
