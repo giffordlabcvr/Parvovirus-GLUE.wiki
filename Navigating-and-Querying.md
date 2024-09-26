@@ -47,6 +47,30 @@ reference           sequence            source              var-almt-note
 variation  
 ```
 
+We can also navigate into alignment objects, as shown here:
+
+```
+Mode path: /project/parvoviridae
+GLUE> alignment AL_GENUS_Proto
+OK
+Mode path: /project/parvoviridae/alignment/AL_GENUS_Proto
+```
+
+This will make new command options available - as revealed by tab command completion:
+
+```
+Mode path: /project/parvoviridae/alignment/AL_GENUS_Proto
+GLUE> 
+add                amino-acid         clear              commit             config             
+console            count              data-util          demote             derive             
+descendent-tree    exit               export             extract            file-util          
+glue-engine        help               list               member             new-context        
+project-mode       quit               remove             render-object      root-mode          
+run                score              set                show               unset              
+variation          web-list           
+```
+
+
 ### 2\. Executing Commands
 
 The command line interface provides a means to interact with project data items. For example, alignments can be listed using the following command:
@@ -118,28 +142,5 @@ Alignments found: 29
 
 
 
-
-We can also navigate into alignment objects, as shown here:
-
-```
-Mode path: /project/parvoviridae
-GLUE> alignment AL_GENUS_Proto
-OK
-Mode path: /project/parvoviridae/alignment/AL_GENUS_Proto
-```
-
-This will make new command options available - as revealed by tab command completion:
-
-```
-Mode path: /project/parvoviridae/alignment/AL_GENUS_Proto
-GLUE> 
-add                amino-acid         clear              commit             config             
-console            count              data-util          demote             derive             
-descendent-tree    exit               export             extract            file-util          
-glue-engine        help               list               member             new-context        
-project-mode       quit               remove             render-object      root-mode          
-run                score              set                show               unset              
-variation          web-list           
-```
 
 
