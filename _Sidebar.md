@@ -6,6 +6,12 @@
 4. **[Native Installation](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Native-Installation)**
 5. **[Docker Installation](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Docker-Installation)**
 
+## GLUE Concepts
+
+1. **[Project Data Model](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema)**
+2. **[Interacting with Projects](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Navigating-and-Querying)**
+3. **[Alignment Tree Concept](https://github.com/giffordlabcvr/Dengue-Parvovirus/wiki/Alignment-Tree)**
+
 ## Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Project-Overview)**
@@ -37,16 +43,6 @@
 6. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-MSAs)**
 7. **[Nomenclature](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Nomenclature)**
 8. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Phylogenies)**
-
-
-## Usage
-
-1. **[Introduction](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Introduction)**
-2. **[Database Queries](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Database-Queries)**
-3. **[Sequences](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Sequence-Manipulation)**
-4. **[Alignment](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Alignment-Manipulation)**
-6. **[Mutation Frequencies](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Mutation-Frequencies)**
-7. **[Motif Scanning](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Motif-Scanning)**
 
 ## Reference
 
