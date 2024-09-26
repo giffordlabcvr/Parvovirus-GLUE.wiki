@@ -28,7 +28,7 @@ Projects found: 1
 
 ### 2\. Navigating into Data Objects
 
-You can navigate into a specific data object, such as the parvoviridae project, via the GLUE console. For example, if you type the following command and press return, the mode path will update accordingly:
+You can navigate into a specific data object, such as the parvoviridae project, via the GLUE console. For example, if you type the following command and press return, the mode path will update as shown:
 
 ```
 Mode path: /
