@@ -93,7 +93,7 @@ Mode path: /
 ```
 
 
-### 2\. Executing Commands
+### 3\. Executing Commands
 
 The command line interface provides a means to interact with project data items. For example, alignments can be listed using the following command:
 
