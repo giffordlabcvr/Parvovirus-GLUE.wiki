@@ -46,5 +46,5 @@
 
 ## Reference
 
-1. **[EPV Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EPV-Publications)**
+1. **[Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Publications)**
 
