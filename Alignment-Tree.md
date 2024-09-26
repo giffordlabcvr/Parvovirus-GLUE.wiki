@@ -17,12 +17,6 @@ In GLUE, an *alignment tree* is used to organize and relate virus sequences base
     -   Virus sequences are assigned to clades by becoming *AlignmentMembers* of the appropriate Alignment object.
     -   As we learn more about the evolutionary relationships between viruses, new clades can be added, and sequences may be reassigned to different clades as needed.
 
-### Building the Evolutionary Hypothesis
-
-The alignment tree reflects our current understanding of how viruses are related through evolution. It is built from comparisons of virus sequences to find similarities at the DNA level (nucleotide homology). As we refine these comparisons using computational methods (e.g., RAxML), the alignment tree becomes more detailed, but it can also represent less complete evolutionary knowledge. This flexibility allows the alignment tree to adapt as new viruses are discovered and sequenced.
-
-The evolutionary hypothesis can range from minimal knowledge (all sequences are in one group) to a fully detailed phylogenetic tree where the relationship between every sequence is clear.
-
 ### Alignment Tree Invariant
 
 A core rule called the *alignment tree invariant* ensures the tree remains logically consistent. This rule states that if an Alignment object (representing a clade) is a descendant of another, the *ReferenceSequence* (which constrains the Alignment) must also belong to the parent clade. In this way, every parent clade contains at least one representative sequence from its descendant clades.
