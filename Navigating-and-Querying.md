@@ -25,28 +25,6 @@ Projects found: 1
 ```
 
 
--   **Exiting a Level:** To move up one level in the data model:
-
-```
-GLUE> exit
-```
-
-You will return to the previous level:
-
-```
-Mode path: /project/parvoviridae
-```
-
--   **Shortcut to Project or Root Levels:** To return directly to the project or root level:
-
-```
-GLUE> project-mode
-Mode path: /project/parvoviridae/
-
-GLUE> root-mode
-Mode path: /
-```
-
 ### 2\. Navigating into Data Objects
 
 You can navigate into a specific data object, such as the parvoviridae project, via the GLUE console. For example, if you type the following command and press return, the mode path will update as shown:
@@ -89,6 +67,29 @@ glue-engine        help               list               member             new-
 project-mode       quit               remove             render-object      root-mode          
 run                score              set                show               unset              
 variation          web-list           
+```
+
+
+-   **Exiting a Level:** To move up one level in the data model:
+
+```
+GLUE> exit
+```
+
+You will return to the previous level:
+
+```
+Mode path: /project/parvoviridae
+```
+
+-   **Shortcut to Project or Root Levels:** To return directly to the project or root level:
+
+```
+GLUE> project-mode
+Mode path: /project/parvoviridae/
+
+GLUE> root-mode
+Mode path: /
 ```
 
 
