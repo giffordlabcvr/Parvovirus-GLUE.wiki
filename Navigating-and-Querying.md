@@ -87,6 +87,36 @@ GLUE> project parvoviridae list alignment -s parent.displayName name clade_categ
 Alignments found: 29
 ```
 
+### Command Breakdown
+
+-   **Command**: `project parvoviridae list alignment -s parent.displayName name clade_category parent.displayName`
+
+    -   **project parvoviridae**: Sets the active project to 'parvoviridae', meaning all subsequent commands apply to this project.
+    -   **list alignment**: Lists all alignments defined in the project.
+    -   **-s parent.displayName**: Sorts the output by the `parent.displayName` field, which represents the display name of the parent alignment.
+    -   **name clade_category parent.displayName**: Specifies the fields to display in the output:
+        -   `name`: The name of each alignment.
+        -   `clade_category`: The taxonomic category (e.g., Subfamily, Genus, Supergenus) assigned to the alignment.
+        -   `parent.displayName`: The display name of the parent alignment, which provides hierarchical context.
+
+### Output Breakdown
+
+-   **Table Headers**:
+
+    -   `name`: The unique identifier of the alignment.
+    -   `clade_category`: Indicates the taxonomic rank of the alignment (e.g., Subfamily, Genus).
+    -   `parent.displayName`: Shows the name of the parent alignment that categorizes the current alignment.
+-   **Sorting**:
+
+    -   The output is sorted by the `parent.displayName` field. This means that alignments are grouped and listed in order based on their parent alignments' display names.
+-   **Output Rows**:
+
+    -   Each row represents an alignment within the 'parvoviridae' project.
+    -   The rows are grouped by their parent alignment, and within each group, the specific alignments are listed along with their clade category.
+
+
+
+
 We can also navigate into alignment objects, as shown here:
 
 ```
