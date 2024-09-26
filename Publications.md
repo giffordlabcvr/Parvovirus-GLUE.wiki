@@ -30,6 +30,10 @@ Pénzes JJ, Marsile-Medun S, Agbandje-McKenna M, and RJ Gifford **(2018)**
 Endogenous amdoparvovirus-related elements reveal insights into the biology and evolution of vertebrate parvoviruses.  
 *Virus Evolution* [view](https://academic.oup.com/ve/article/4/2/vey026/5179240)  
 
+Gloria Arriagada and RJ Gifford **(2014)**  
+Parvovirus-derived endogenous viral elements in two South American rodent genomes.  
+*J. Virol.* [view](http://jvi.asm.org/content/88/20/12158.long)  
+
 ### Software
 
 Singer JB, Thomson EC, McLauchlan J, Hughes J, and RJ Gifford **(2018)**  
@@ -37,12 +41,11 @@ GLUE: A flexible software system for virus sequence data.
 *BMC Bioinformatics* [view](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2459-9)  
 
 Zhu H, Dennis T, Hughes J, and RJ Gifford **(2018)**  
-Database-integrated genome screening (DIGS): exploring genomes heuristically using sequence similarity search tools and a relational database. [preprint](https://www.biorxiv.org/content/early/2018/04/25/246835)  
+Database-integrated genome screening (DIGS): exploring genomes heuristically using sequence similarity search tools and a relational database. [preprint](https://www.biorxiv.org/content/early/2018/04/25/246835)
+
+### Nomenclature 
 
 Gifford RJ, Blomberg B, Coffin JM, Fan H, Heidmann T, Mayer J, Stoye J, Tristem M, and WE Johnson **(2018)**  
 Nomenclature for endogenous retrovirus (ERV) loci.  
 *Retrovirology* [view](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1)  
 
-Gloria Arriagada and RJ Gifford **(2014)**  
-Parvovirus-derived endogenous viral elements in two South American rodent genomes.  
-*J. Virol.* [view](http://jvi.asm.org/content/88/20/12158.long)  
