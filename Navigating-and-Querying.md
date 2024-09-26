@@ -26,9 +26,9 @@ Projects found: 1
 
 
 
-### 2\. Navigating GLUE Projects
+### 2\. Navigating into Data Objects
 
--   **Navigating into Data Objects:**  You can navigate into a specific data object, such as the parvoviridae project, via the GLUE console. For example, if you type the following command and press return, the mode path will update accordingly:
+You can navigate into a specific data object, such as the parvoviridae project, via the GLUE console. For example, if you type the following command and press return, the mode path will update accordingly:
 
 ```
 Mode path: /
@@ -47,7 +47,9 @@ reference           sequence            source              var-almt-note
 variation  
 ```
 
--   **Executing Commands:**  The command line interface provides a means to interact with project data items. For example, alignments can be listed using the following command:
+### 2\. Executing Commands
+
+The command line interface provides a means to interact with project data items. For example, alignments can be listed using the following command:
 
 ```
 GLUE> project parvoviridae list alignment -s parent.displayName name clade_category parent.displayName
