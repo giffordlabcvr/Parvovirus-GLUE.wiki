@@ -1,4 +1,4 @@
-### Project Interaction Overview for GLUE Users
+## Project Interaction Overview for GLUE Users
 
 GLUE provides a *command-line interface* for interacting with the Parvovirus-GLUE project database, executing bioinformatics functions, and exporting results. This page explains how to navigate the GLUE environment, perform database queries, and export the data for further analysis.
 
