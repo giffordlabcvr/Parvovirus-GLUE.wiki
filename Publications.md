@@ -1,11 +1,11 @@
-Endogenous Parvovirus Publications
-==================================
+### Endogenous Parvoviruses
 
 Campbell M, Loncar S, Gifford RJ, Kotin R, and RJ Gifford **(2022)**  
 Comparative analysis reveals the long-term co-evolutionary history of parvoviruses and vertebrates.  
 *PLoS Biology* [view](https://doi.org/10.1371/journal.pbio.3001867)  
 
-Hildebrandt E, Penzes J, Gifford RJ, Agbandje-Mckenna M, and R Kotin **(2020)**  
+Hildebrandt E, Penzes J, Gifford
+ RJ, Agbandje-Mckenna M, and R Kotin **(2020)**  
 Evolution of dependoparvoviruses across geological timescales – implications for design of AAV-based gene therapy vectors.  
 *Virus Evolution* [view](https://academic.oup.com/ve/article/doi/10.1093/ve/veaa043/5842153)  
 
@@ -29,6 +29,8 @@ Molecular properties and evolutionary origins of a parvovirus-derived myosin fus
 Pénzes JJ, Marsile-Medun S, Agbandje-McKenna M, and RJ Gifford **(2018)**  
 Endogenous amdoparvovirus-related elements reveal insights into the biology and evolution of vertebrate parvoviruses.  
 *Virus Evolution* [view](https://academic.oup.com/ve/article/4/2/vey026/5179240)  
+
+### Software
 
 Singer JB, Thomson EC, McLauchlan J, Hughes J, and RJ Gifford **(2018)**  
 GLUE: A flexible software system for virus sequence data.  
