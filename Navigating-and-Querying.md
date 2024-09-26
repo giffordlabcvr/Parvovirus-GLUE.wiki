@@ -25,6 +25,27 @@ Projects found: 1
 ```
 
 
+-   **Exiting a Level:** To move up one level in the data model:
+
+```
+GLUE> exit
+```
+
+You will return to the previous level:
+
+```
+Mode path: /project/parvoviridae
+```
+
+-   **Shortcut to Project or Root Levels:** To return directly to the project or root level:
+
+```
+GLUE> project-mode
+Mode path: /project/parvoviridae/
+
+GLUE> root-mode
+Mode path: /
+```
 
 ### 2\. Navigating into Data Objects
 
