@@ -47,7 +47,7 @@ reference           sequence            source              var-almt-note
 variation  
 ```
 
-For example, alignments can be listed with the following command:
+-   **Executing Commands:**  The command line interface provides a means to interact with project data items. For example, alignments can be listed using the following command:
 
 ```
 GLUE> project parvoviridae list alignment -s parent.displayName name clade_category parent.displayName
