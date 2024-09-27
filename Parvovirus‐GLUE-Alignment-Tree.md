@@ -1,4 +1,4 @@
-## Alignments Included in the Parvovirus-GLUE
+## Alignments Included in Parvovirus-GLUE
 
 Multiple sequence alignments (MSAs) in the Parvovirus-GLUE project include:
 
