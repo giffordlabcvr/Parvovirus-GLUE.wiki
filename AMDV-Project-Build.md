@@ -45,5 +45,11 @@ Notice that I’m in the Parvovirus-GLUE directory when I initiate GLUE. This di
 
 Next, navigate to the parvoviridae project as shown:
 
+```
+GLUE> project parvoviridae 
+OK
+Mode path: /project/parvoviridae/
+```
 
+Now create the module using its [configuration file](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/modules/build/genus/amdo/amdoNcbiImporterExample.xml), which is contained in the Parvovirus-GLUE project:
 
