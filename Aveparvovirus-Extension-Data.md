@@ -1,6 +1,6 @@
 ### Background
 
-Aveparvoviruses are a genus within the Parvoviridae family, specifically classified under the Parvovirinae subfamily. This genus is primarily associated with avian hosts, particularly birds, and is of interest due to its potential implications in avian health and disease.
+Aveparvoviruses are a genus within the *Parvoviridae* family, specifically classified under the *Parvovirinae* subfamily. This genus is primarily associated with avian hosts, particularly birds, and is of interest due to its potential implications in avian health and disease.
 
 ### Reference Sequences
 
