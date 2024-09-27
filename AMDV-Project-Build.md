@@ -15,3 +15,15 @@ Most importantly, it is unclear whether the pathology of AD in captive mink is t
 With the increased availability of molecular sequence data, it may now be feasible to gain insights into the natural history and evolution of amdoparvoviruses, potentially shedding light on the emergence of AD.
 
 In this tutorial, we will use the Parvovirus-GLUE project and published sequence data to investigate the distribution, diversity, and evolution of AMDV.
+
+### **1\. Downloading All Available AMDV Sequences from GenBank**
+
+* * * * *
+
+To download all AMDV entries in NCBI GenBank, we will use a customized version of GLUE's `ncbiImporter` module. The project-specific configuration of this module can be viewed [here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/modules/build/genus/amdo/amdoNcbiImporterExample.xml). The module is configured to download sequences based on the following query phrase:
+
+*"Carnivore amdoparvovirus 1"[Organism] AND 200:5000[SLEN]*
+
+This `eSearchTerm` is a standard NCBI Entrez text query that specifies all GenBank entries labeled "Carnivore amdoparvovirus 1" in the 'Organism' field and with lengths between 200 and 5000 nucleotides (nt).
+
+To use the module, initiate GLUE on the command line as follows:
