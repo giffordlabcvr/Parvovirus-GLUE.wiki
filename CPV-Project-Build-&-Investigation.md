@@ -1,10 +1,8 @@
 ### Cross-Species Transmission of Viruses and Pandemic Spread: The Case of Carnivore Protoparvovirus 1
 
-#### Introduction
+#### Introduction: Emergence of Pathogenic Parvoviruses in Dogs
 
-This document discusses the cross-species transmission of viruses, focusing on **Carnivore protoparvovirus 1** as an iconic example of a virus transmitted across species, leading to a global pandemic in the late 20th century.
-
-#### Emergence of Pathogenic Parvoviruses in Dogs
+**Carnivore protoparvovirus 1** is considered an iconic example of cross-species transmission leading to a global pandemic in the late 20th century.
 
 During the 20th century, several novel parvoviruses were isolated, often in association with disease outbreaks. A particularly striking example is the emergence of pathogenic parvoviruses in dogs during the late 1970s. This emergence was notable for its sudden and global nature, with reports of the disease appearing almost simultaneously in different parts of the world, including the USA, Australia, and Europe.
 
