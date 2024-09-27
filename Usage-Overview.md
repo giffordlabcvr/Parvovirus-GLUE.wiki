@@ -1,4 +1,4 @@
-Users and client systems interact with the GLUE database and functionality via the [Command Layer](http://glue-tools.cvr.gla.ac.uk/#commandLayer).
+Users and client systems interact with the GLUE database and functionality via the **Command Layer**.
 
 The core set of GLUE commands support operations such as:
 
