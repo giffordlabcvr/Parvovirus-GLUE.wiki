@@ -2,7 +2,7 @@ The Parvovirus-GLUE **core project** provides a minimal set of essential data co
 
 The data items included in the core project are:
 
-1. A set of parvovirus genome feature definitions covering all genera.
+1. A set of parvovirus [genome feature definitions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Genome-features) covering all genera.
 
 2. An annotated reference genome sequence for each parvovirus genus (i.e. one species per genus)
 
