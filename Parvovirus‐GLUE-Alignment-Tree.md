@@ -8,10 +8,6 @@ Multiple sequence alignments (MSAs) in the Parvovirus-GLUE core project include:
 
 Please note that the repository also contains [**genus-level**](https://github.com/giffordlabcvr/Parvovirus-GLUE/tree/master/alignments/internal/genus/) alignments constructed to represent proposed homologies between the genomes of representative members of specific parvovirus genera. These are imported when genus-level extensions are added to the core project.
 
-## Constrained versus Unconstrained Alignments
-
-In GLUE, multiple sequence alignments can be represented in two forms; constrained and unconstrained. In unconstrained alignments, no fixed system of numbering is applied, and columns are inserted into the alignment as necessary to represent the homologies between sequences. By contrast, constrained alignments are anchored on a specific reference sequence, and use the coordinates of that reference to refer to homologies at specific nucleotide and amino acid positions.
-
 ## The Alignment Tree in Parvovirus-GLUE
 
 Parvovirus-GLUE makes use of GLUE's **[constrained alignment tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Alignment-Tree)** data structure.
