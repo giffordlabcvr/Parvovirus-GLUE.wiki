@@ -1,4 +1,4 @@
-The Parvovirus-GLUE **core project** provides a minimal set of essential data components for performing comparative analysis.
+The Parvovirus-GLUE **core project** provides a minimal set of essential data components for performing comparative genomic analysis of parvoviruses.
 
 The data items included in the core project are:
 
