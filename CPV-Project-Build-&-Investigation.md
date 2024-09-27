@@ -4,10 +4,6 @@
 
 This document discusses the cross-species transmission of viruses, focusing on **Carnivore protoparvovirus 1** as an iconic example of a virus transmitted across species, leading to a global pandemic in the late 20th century.
 
-#### Overview of Parvoviruses
-
-Parvoviruses are a family of small DNA viruses that are highly prevalent in nature. They infect a wide range of mammalian species, likely all mammals, and include several viruses that infect humans. The widespread nature of these viruses highlights their ability to adapt to and infect diverse hosts.
-
 #### Emergence of Pathogenic Parvoviruses in Dogs
 
 During the 20th century, several novel parvoviruses were isolated, often in association with disease outbreaks. A particularly striking example is the emergence of pathogenic parvoviruses in dogs during the late 1970s. This emergence was notable for its sudden and global nature, with reports of the disease appearing almost simultaneously in different parts of the world, including the USA, Australia, and Europe.
