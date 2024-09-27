@@ -53,3 +53,10 @@ Mode path: /project/parvoviridae/
 
 Now create the module using its [configuration file](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/modules/build/genus/amdo/amdoNcbiImporterExample.xml), which is contained in the Parvovirus-GLUE project:
 
+```
+Mode path: /project/parvoviridae/
+GLUE> create module -f modules/build/genus/amdo/amdoNcbiImporterExample.xml
+OK
+(1 Module created)
+Mode path: /project/parvoviridae/
+```
