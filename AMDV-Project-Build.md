@@ -60,3 +60,34 @@ OK
 (1 Module created)
 Mode path: /project/parvoviridae/
 ```
+
+To run the module, execute the following command in the GLUE shell:
+
+
+```
+Mode path: /project/parvoviridae/
+GLUE> module amdoNcbiImporterExample import
+```
+
+When I ran this command on March 2, 2022, I obtained the following output:
+
+
+```
+ncbiImporterSummaryResult
+  totalMatching: 1777
+  present: 0
+  surplus: 0
+  missing: 1777
+  deleted: 0
+  downloaded: 1777
+```
+
+Since the GenBank database is continually expanding, you may find that you obtain more sequences when running the same command at a later date. Note that next time the module is run, only the missing sequences will be downloaded.
+
+Now export the sequences to a `source` directory as follows:
+
+
+```
+Mode path: /project/parvoviridae
+GLUE> export source ncbi-curated-parvo-amdv -p sources/genus/amdo/
+```
