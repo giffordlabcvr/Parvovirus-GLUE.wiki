@@ -1,5 +1,7 @@
 Welcome to the **Parvovirus-GLUE** User Guide!
 
+![Parvovirus GLUE](./images/parvovirus-glue-header-large.png)
+
 ### Project Overview
 
 Parvovirus-GLUE is a specialized resource designed to support the comparative analysis of [parvovirus](https://www.sciencedirect.com/science/article/pii/S0065352718300575) genomes.
