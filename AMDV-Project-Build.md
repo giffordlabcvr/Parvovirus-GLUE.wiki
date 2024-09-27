@@ -29,7 +29,8 @@ This `eSearchTerm` is a standard NCBI Entrez text query that specifies all GenBa
 To use the module, initiate GLUE on the command line as follows:
 
 ```
-MyComputer:Parvovirus-GLUE rob$ gluetools.sh 
+MyComputer:Parvovirus-GLUE rob$ gluetools.sh
+ 
 GLUE Version 1.1.103
 Copyright (C) 2015-2020 The University of Glasgow
 This program comes with ABSOLUTELY NO WARRANTY. This is free software, and you
