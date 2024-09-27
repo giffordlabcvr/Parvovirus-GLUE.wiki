@@ -1,5 +1,9 @@
+## Constrained versus Unconstrained Alignments
+
+In GLUE, multiple sequence alignments can be represented in two forms; constrained and unconstrained. In unconstrained alignments, no fixed system of numbering is applied, and columns are inserted into the alignment as necessary to represent the homologies between sequences. By contrast, constrained alignments are anchored on a specific reference sequence, and use the coordinates of that reference to refer to homologies at specific nucleotide and amino acid positions.
 The Alignment Tree Data Structure in GLUE
------------------------------------------
+
+## The Constrained Alignment Tree
 
 ### Overview
 
