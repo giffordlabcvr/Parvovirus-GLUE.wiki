@@ -18,7 +18,7 @@ As more genomic sequences became available, several studies focused on the evolu
 
 -   **Iatrogenesis**: The possibility that the disease could have been caused by medical or veterinary interventions has been largely excluded in the literature, but this exclusion warrants further examination.
 
--   **Threat to Wild Carnivores**: The impact of **Carnivore protoparvovirus 1** on wild carnivores remains a concern. Given the virus's robustness and ability to survive in the environment, the potential threat to wildlife should not be underestimated.
+-   **Threat to Wild Carnivores**: The impact of **Carnivore protoparvovirus 1** on wild carnivores. How serious is it really?
 
 #### Shifting Perspectives on Parvovirus Ecology and Evolution
 
