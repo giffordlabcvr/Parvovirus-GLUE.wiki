@@ -10,6 +10,8 @@ Other related viruses: While parvovirus B19 is the best-studied, other erythropa
 
 Tabular data summarising erythroparvovirus species reference sequences can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/genus/erythro-refseqs-side-data.tsv)**.
 
+**Note**: Included in this set is an incomplete erythroparvovirus genome sequence identified in WGS data of an ungulate - the Masai giraffe (*Giraffa camelopardalis tippelskirchii*).
+
 ### Multiple Sequence Alignments
 
 Multiple sequence alignments (MSAs) spanning complete erythroparvovirus genomes can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/alignments/internal/genus/parvovirinae/erythro/erythro-genome.aln.fna)**.
