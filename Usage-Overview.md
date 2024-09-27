@@ -7,7 +7,7 @@ The core set of GLUE commands support operations such as:
 -   Deriving frequencies of amino acid resdiues within a certain set of sequences
 -   Scanning sequences for specific nucleotide or amino acid patterns
 
-Further GLUE command functionality is accessed using [Modules](http://glue-tools.cvr.gla.ac.uk/#modules).
+Further GLUE command functionality is accessed using **[Modules](http://glue-tools.cvr.gla.ac.uk/#modules)**.
 
 These provide built-in functionality, customised on a project-specific basis.
 
