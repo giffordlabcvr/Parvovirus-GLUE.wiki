@@ -15,7 +15,7 @@
 ## Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Project-Overview)**
-2. **[Schema Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Pavovirus-GLUE-Schema-Extensions)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Project-Schema-Extensions)**
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
 5. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Parvovirus%E2%80%90GLUE-Alignment-Tree)**
