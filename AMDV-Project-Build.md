@@ -87,3 +87,12 @@ Now export the sequences to a `source` directory as follows:
 Mode path: /project/parvoviridae
 GLUE> export source ncbi-curated-parvo-amdv -p sources/genus/amdo/
 ```
+
+### **2\. Importing AMDV Sequences and Metadata from GenBank Files**
+
+* * * * *
+
+Now that we've downloaded a set of AMDV sequences, we can incorporate them into the Parvovirus-GLUE project. Load the sequences as follows:
+
+
+
