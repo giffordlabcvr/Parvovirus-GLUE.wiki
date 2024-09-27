@@ -46,5 +46,5 @@
 
 ## Reference
 
-1. **[Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Publications)**
+1. **[Related Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Related-Publications)**
 
