@@ -27,3 +27,22 @@ To download all AMDV entries in NCBI GenBank, we will use a customized version o
 This `eSearchTerm` is a standard NCBI Entrez text query that specifies all GenBank entries labeled "Carnivore amdoparvovirus 1" in the 'Organism' field and with lengths between 200 and 5000 nucleotides (nt).
 
 To use the module, initiate GLUE on the command line as follows:
+
+```
+MyComputer:Parvovirus-GLUE rob$ gluetools.sh 
+GLUE Version 1.1.103
+Copyright (C) 2015-2020 The University of Glasgow
+This program comes with ABSOLUTELY NO WARRANTY. This is free software, and you
+are welcome to redistribute it under certain conditions. For details see
+GNU Affero General Public License v3: http://www.gnu.org/licenses/
+
+Mode path: /
+GLUE>
+```
+
+Notice that I’m in the Parvovirus-GLUE directory when I initiate GLUE. This directory will be the default working directory, so when referencing a file from the GLUE console, you’ll need to do so relative to this directory.
+
+Next, navigate to the parvoviridae project as shown:
+
+
+
