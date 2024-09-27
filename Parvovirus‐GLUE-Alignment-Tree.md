@@ -14,7 +14,7 @@ In GLUE, multiple sequence alignments can be represented in two forms; constrain
 
 ## The Alignment Tree in Parvovirus-GLUE
 
-Parvovirus-GLUE makes use of GLUE's [constrained alignment Tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Alignment-Tree) data structure.
+Parvovirus-GLUE makes use of GLUE's **[constrained alignment tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Alignment-Tree)** data structure.
 
 For the highest taxonomic levels (i.e. at the root) we aligned only the most conserved regions of the NS gene, whereas for the lower taxonomic levels (i.e. within and below genus level) we aligned complete genomes. 
 
