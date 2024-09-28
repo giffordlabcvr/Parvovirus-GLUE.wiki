@@ -1,4 +1,4 @@
-### Steps to Installing Dengue-GLUE
+### Steps to Installing Parvovirus-GLUE
 
 1. **Install GLUE Software Framework**: If you haven't already installed native GLUE, do so by following the [native installation instructions](http://glue-tools.cvr.gla.ac.uk/#/installation) on the GLUE website.
 
