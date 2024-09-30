@@ -66,7 +66,7 @@ GLUE>
 You can now install a pre-built GLUE dataset in the gluetools-mysql container. While the gluetools-mysql container is running, you can install various pre-built GLUE projects. For example, the latest NCBI-HCV-GLUE project build can be installed using this command: 
 
 ```
-docker exec gluetools-mysql installGlueProject.sh dengue_glue
+docker exec gluetools-mysql installGlueProject.sh parvovirus_glue
 ```
 
 ### 9. Add a Local Files Container
@@ -77,10 +77,10 @@ Optionally, you can add local files to be used in the glue tools container by se
 --workdir /opt/gluetools/projects/my_glue_project
 ```
 
-Here we are creating a dengue folder in the opt/gluetools directory that will be set up as a working directory:
+Here we are creating a parvovirus folder in the opt/gluetools directory that will be set up as a working directory:
 
 ```
-docker run --rm -it --name gluetools --volume /path/to/file/:/opt/dengue --workdir /opt/dengue --link gluetools-mysql cvrbioinformatics/gluetools:latest 
+docker run --rm -it --name gluetools --volume /path/to/file/:/opt/parvovirus --workdir /opt/parvovirus --link gluetools-mysql cvrbioinformatics/gluetools:latest 
 
 GLUE Version 1.1.113
 Copyright (C) 2015-2020 The University of Glasgow
@@ -89,7 +89,7 @@ are welcome to redistribute it under certain conditions. For details see
 GNU Affero General Public License v3: http://www.gnu.org/licenses/
 
 Mode path: /
-Option load-save-path: /opt/dengue
+Option load-save-path: /opt/parvovirus
 ```
 
 
