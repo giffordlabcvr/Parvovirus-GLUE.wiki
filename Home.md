@@ -18,11 +18,7 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 
 4.  **Built for Comparative Genomics**: Sequence data is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships more completely. Richly anotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
 
-5.  **Reusable Data Objects**: High-value data items, such as multiple sequence alignments, can be reused, enhancing efficiency.
-
-6.  **Reproducible Workflows**: Designed to ensure reproducibility, Parvovirus-GLUE provides a platform for sharing standardized analyses, facilitating collaboration and transparent research practices.
-
-7. **Validation and Data Integrity**: Enforces high data integrity through cross-validation, ensuring reliable results.
+5.  **Efficient and Reproducible Data Management**: Parvovirus-GLUE enhances efficiency through the reuse of high-value data items, such as multiple sequence alignments, while ensuring reproducibility by providing a platform for sharing standardized analyses.
 
 
 ### Getting Started
