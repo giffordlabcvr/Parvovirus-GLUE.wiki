@@ -10,7 +10,8 @@
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema)**
 2. **[Interacting with Projects](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Navigating-and-Querying)**
-3. **[Alignment Tree Concept](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Alignment-Tree)**
+3. **[[Schema EXtensions]]**
+4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Alignment-Tree)**
 
 ## Core Project
 
