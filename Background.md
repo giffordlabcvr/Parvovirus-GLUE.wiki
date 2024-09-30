@@ -50,11 +50,11 @@ By comparing parvovirus genomes, researchers can gain insights into evolutionary
 
 8.  **Epidemiology**: Genomic comparisons help track viral spread, detect emerging strains, and guide outbreak responses and vaccine updates.
 
-9. **Paleovirology**: EVEs provide a historical record of past infections, and comparisons can reconstruct ancient viral genomes, revealing long-term viral evolution.
+9. **Paleovirology**: EVEs provide a historical record of past infections. Comparisons of EVEs and virus genomes can reveal ancient viral genomes, revealing long-term viral evolution.
 
 ### Parvovirus-GLUE and Comparative Genomics
 
-Parvovirus-GLUE aims to enable  researchers to perform large-scale comparative genomic analyses by providing access to standardized datasets of parvovirus genomes.
+Parvovirus-GLUE aims to enable  researchers to perform large-scale comparative genomic analyses by providing access to standardized datasets of parvovirus genomes, combined with analysis tools.
 
 Parvovirus-GLUE can be customized to focus on specific genera or species of parvoviruses, allowing researchers to tailor their analyses to particular research questions, such as the evolution of dependoparvoviruses (e.g., AAVs) or amdoparvoviruses (e.g., Aleutian mink disease virus).
 
