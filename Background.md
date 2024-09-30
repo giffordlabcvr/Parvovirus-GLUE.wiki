@@ -53,8 +53,24 @@ By comparing parvovirus genomes, researchers can gain insights into evolutionary
 
 ### Parvovirus-GLUE and Comparative Genomics
 
-Parvovirus-GLUE aims to enable  researchers to perform large-scale comparative genomic analyses by providing access to standardized datasets of parvovirus genomes, combined with analysis tools.
+Parvovirus-GLUE is designed to support large-scale comparative genomic analyses by providing standardized datasets and flexible analysis tools. These tools enable researchers to investigate parvovirus diversity, evolution, and biology across various species and strains. Key features include:
 
-Parvovirus-GLUE can be customized to focus on specific genera or species of parvoviruses, allowing researchers to tailor their analyses to particular research questions.
+1.  **Phylogenetic Analysis**: Integration with RAXML allows users to construct phylogenetic trees from genomic data. Pre-configured alignments and reference sequences enable precise control over how partitions are formed, while complex phylogenetic workflows can be streamlined using GLUE command files, making advanced analyses more accessible.
+
+2.  **Host Range, Tropism & Pathogenesis**: Researchers can investigate host specificity, tissue tropism, and pathogenicity using standardized reference genomes. Parvovirus-GLUE allows comparative analysis across multiple isolates or strains, making it easier to identify genetic factors that drive these phenotypes.
+
+3.  **Immune Evasion & Vaccine Development**: Users can explore mutation hotspots and conserved regions to study antigenic variation and immune evasion strategies. These insights are critical for designing vaccines or therapeutics targeting essential viral regions and for monitoring viral evolution in response to immune pressure.
+
+4.  **Genetic Variation Exploration**: Parvovirus-GLUE offers a standardized yet flexible system for defining genome feature coordinates, enabling researchers to explore genetic variation at a high resolution. Commands for querying amino acid frequencies can be used in combination with genome feature coordinates and the Parvovirus-GLUE data model, allowing for stratified analyses using 'where' clauses to filter and organize sequence data.
+
+5.  **Functional Genomics**: Genomic annotations within Parvovirus-GLUE allow researchers to identify and analyze functional elements, such as replication origins and regulatory regions. The platform helps link genomic variation to protein structure and function, shedding light on how specific mutations influence viral replication and pathogenicity.
+
+6.  **Variation Scanning**: Parvovirus-GLUE provides a mechanism for defining sequence variations using regular expressions (REGEX) and scanning large datasets for the presence of these variations. This functionality is particularly useful for identifying specific mutations across consensus or reference sequences, as well as for analyzing deep sequencing data.
+
+7.  **Epidemiology & Outbreak Tracking**: Parvovirus-GLUE supports the real-time tracking of viral spread and the emergence of new strains by comparing outbreak genomes with reference data. These comparisons can inform epidemiological studies, help manage outbreaks, and guide the development of updated vaccines.
+
+8.  **Customizable Analysis Pipelines**: Researchers can customize datasets and analysis workflows for specific parvovirus genera or species. GLUE allows the scripting of multi-step processes such as alignment, feature annotation, and phylogeny construction, ensuring reproducibility and streamlining future analyses.
+
+By offering these features, Parvovirus-GLUE provides researchers with the tools needed to address a wide range of comparative genomics questions, from evolutionary studies to epidemiological tracking, all within a unified and flexible framework.
 
 
