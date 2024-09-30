@@ -19,7 +19,7 @@ The **GLUE** software framework provides an extensible platform for implementing
 
 ### Advances in Parvovirus Discovery 
 
-In recent years, high-throughput sequencing and new metagenomic methods have led to the discovery of **numerous novel parvovirus species**. Furthermore, progress in whole genome sequencing (WGS) has revealed that DNA sequences derived from parvoviruses commonly occur in animal  genomes as **endogenous viral elements**. The availability of sequence data from a wide range of diverse parvovirus species provides unprecedented opportunities to utilise comparative approaches to investigate parvovirus biology. 
+In recent years, high-throughput sequencing and new metagenomic methods have led to the discovery of **numerous novel parvovirus species**. Furthermore, progress in whole genome sequencing (WGS) has revealed that DNA sequences derived from parvoviruses commonly occur in animal  genomes as **endogenous viral elements**. 
 
 ![Parvovirus EVEs](./images/parvo-paleovirus-header.png)
 ![Parvovirus EVEs](./images/parvo-paleovirus-midlevel.png)
@@ -27,6 +27,8 @@ In recent years, high-throughput sequencing and new metagenomic methods have led
 > Some of the species in which **novel parvoviruses** and **endogenous parvoviral elements (EPVs)** have been identified.  
 > **Top row**, left to right: [Masai giraffe](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Erythroparvovirus-Extension-Data) (*Giraffa camelopardalis tippelskirchii*), Tasmanian devil (*Sarcophilus harrisii*), elephants (*Elephantidae*), chinchilla (*Chinchilla lanigera*).  
 > **Bottom row**, left to right: Northern fur seals (*Callorhinus ursinus*), pit vipers (*Crotalinae*), Leadbetter's possum (*Gymnobelideus leadbeateri*), Transcaucasian mole vole (*Ellobius lutescens*).
+
+The availability of sequence data from a wide range of diverse parvovirus species provides unprecedented opportunities to utilise comparative approaches to investigate parvovirus biology. 
 
 ### Comparative Genomics and Parvovirus Research
 
