@@ -34,7 +34,7 @@ In recent years, high-throughput sequencing and new metagenomic methods have led
 
 1.  **Evolution & Phylogeny**: Genome comparisons allow reconstruction of virus evolutionary history, and thereby facilitate understanding of parvovirus distribution and diversity.
 
-2.  **Host Range & Adaptation**: Comparisons cam identify viral traits for host specificity and adaptations that allow parvoviruses to infect new species.
+2.  **Host Range & Adaptation**: Comparisons can identify viral traits for host specificity and adaptations that allow parvoviruses to infect new species.
 
 3.  **Tropism & Pathogenesis**: By comparing virus strains, researchers can uncover genetic factors determining tissue specificity and pathogenicity.
 
