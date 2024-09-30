@@ -55,6 +55,6 @@ By comparing parvovirus genomes, researchers can gain insights into evolutionary
 
 Parvovirus-GLUE aims to enable  researchers to perform large-scale comparative genomic analyses by providing access to standardized datasets of parvovirus genomes, combined with analysis tools.
 
-Parvovirus-GLUE can be customized to focus on specific genera or species of parvoviruses, allowing researchers to tailor their analyses to particular research questions, such as the evolution of dependoparvoviruses (e.g., AAVs) or amdoparvoviruses (e.g., Aleutian mink disease virus).
+Parvovirus-GLUE can be customized to focus on specific genera or species of parvoviruses, allowing researchers to tailor their analyses to particular research questions.
 
 
