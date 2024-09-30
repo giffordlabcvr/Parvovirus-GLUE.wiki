@@ -8,8 +8,6 @@ AMDV causes an immune complex-associated progressive syndrome in American mink (
 
 AMDV infection is known to be widespread in wild mink as well as in farmed animals, and related amdoparvoviruses have been identified in other carnivore species, including raccoon dogs, foxes, skunks, and red pandas. Recent findings from metagenomic and paleovirological studies suggest that amdoparvoviruses may infect a broader range of mammalian orders.
 
-If you are interested in analyzing the genomic variation or comparing amdoparvoviruses across different species or isolates, the Amdoparvovirus extension of Parvovirus-GLUE may provide a useful framework.
-
 ### Reference Sequences
 
 Tabular data summarising amdoparvovirus species reference sequences can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/genus/amdo-refseqs-side-data.tsv)**.
