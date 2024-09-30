@@ -42,7 +42,7 @@ By comparing parvovirus genomes, researchers can gain insights into evolutionary
 
 4.  **Immune Evasion**: Identification of mutation hotspots and antigenic variation can inform vaccine development and understanding of viral evolution under immune pressure.
 
-5.  **Functional Genomics**: Genomic comparisons highlight functional elements and protein structure-function relationships critical for viral replication.
+5.  **Functional Genomics**: Genomic comparisons can highlight functional elements and protein structure-function relationships critical for viral replication.
 
 6.  **Genomic Conservation**: Conserved regions important for viral function are identified for drug or vaccine targeting, while variable regions help understand viral adaptation.
 
