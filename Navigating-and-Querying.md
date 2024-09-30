@@ -1,6 +1,6 @@
 ### 1\. The GLUE Engine and Command Layer
 
-GLUE's **command layer** serves as its public interface, enabling users (and client programs) to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows.
+GLUE contains an interactive **command layer** that serves as its public interface, enabling users (and client programs) to manipulate data in GLUE projects. The command layer provides a range of productivity-oriented features such as automatic command completion, command history and interactive paging through tabular data. 
 
 Projects within GLUE are structured according to an underlying [data model](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema), and users interact with data objects using a command-line interface (the GLUE console).
 
