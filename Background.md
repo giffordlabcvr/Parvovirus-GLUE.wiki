@@ -36,21 +36,19 @@ In recent years, high-throughput sequencing and new metagenomic methods have led
 
 2.  **Host Range & Adaptation**: Comparisons cam identify viral traits for host specificity and adaptations that allow parvoviruses to infect new species.
 
-3.  **Tropism & Pathogenesis**: By analyzing strains, researchers can uncover genetic factors determining tissue specificity and pathogenicity.
+3.  **Tropism & Pathogenesis**: By comparing virus strains, researchers can uncover genetic factors determining tissue specificity and pathogenicity.
 
 4.  **Immune Evasion**: Identification of mutation hotspots and antigenic variation can inform vaccine development and understanding of viral evolution under immune pressure.
 
-5.  **Horizontal Gene Transfer**: This analysis detects recombination events and ancient viral integrations (EVEs), providing insights into viral evolution and past infections.
+5.  **Genomic Conservation**: Conserved regions important for viral function are identified for drug or vaccine targeting, while variable regions help understand viral adaptation.
 
-6.  **Genomic Conservation**: Conserved regions important for viral function are identified for drug or vaccine targeting, while variable regions help understand viral adaptation.
+6.  **Functional Genomics**: Genomic comparisons highlight functional elements and protein structure-function relationships critical for viral replication.
 
-7.  **Functional Genomics**: Genomic comparisons highlight functional elements and protein structure-function relationships critical for viral replication.
+7.  **Vaccine & Therapeutic Development**: Identifying conserved elements aids in developing broad-spectrum vaccines, while optimizing gene therapy vectors (e.g., AAVs) through comparative analysis.
 
-8.  **Vaccine & Therapeutic Development**: Identifying conserved elements aids in developing broad-spectrum vaccines, while optimizing gene therapy vectors (e.g., AAVs) through comparative analysis.
+8.  **Epidemiology**: Genomic comparisons help track viral spread, detect emerging strains, and guide outbreak responses and vaccine updates.
 
-9.  **Epidemiology**: Genomic comparisons help track viral spread, detect emerging strains, and guide outbreak responses and vaccine updates.
-
-10. **Paleovirology**: EVEs provide a historical record of past infections, and comparisons can reconstruct ancient viral genomes, revealing long-term viral evolution.
+9. **Paleovirology**: EVEs provide a historical record of past infections, and comparisons can reconstruct ancient viral genomes, revealing long-term viral evolution.
 
 ### Parvovirus-GLUE and Comparative Genomics
 
