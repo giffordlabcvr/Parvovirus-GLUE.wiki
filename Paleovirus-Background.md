@@ -16,7 +16,7 @@ The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-E
 
 - **GLUE Framework Integration:** As part of the Parvovirus-GLUE project, the information contained in this repository can be accessed via GLUE's command layer, minimizing the need for labor-intensive pre-processing and enabling streamlined workflows.
 
-- **Standardized Nomenclature:** A consistent naming system for EPV loci to ensure clarity and interoperability across studies.
+- **Standardized Nomenclature:** A structured **[naming system](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Nomenclature) for EPV loci to ensure clarity and interoperability across studies.
   
 - **Genomic Mapping:** A detailed map showing the precise genomic locations of all known EPV loci in published whole genome sequence assemblies, aiding in comparative genomic studies. We include upstream and downstream flanking genes. Additionally, where ortholog allows minimum age estimation we provide these dates, as well as alignments of orthologs.
 
