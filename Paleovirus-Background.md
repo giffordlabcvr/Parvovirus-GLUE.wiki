@@ -18,7 +18,7 @@ The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-E
 
 - **Standardized Nomenclature:** A consistent naming system for EPV loci to ensure clarity and interoperability across studies.
   
-- **Genomic Mapping:** A detailed map showing the precise genomic locations of all known EPV loci in published whole genome sequence assemblies, aiding in comparative genomic studies.
+- **Genomic Mapping:** A detailed map showing the precise genomic locations of all known EPV loci in published whole genome sequence assemblies, aiding in comparative genomic studies. We include upstream and downstream flanking genes. Additionally, where ortholog allows minimum age estimation we provide these dates, as well as alignments of orthologs.
 
 - **Paleovirus Consensus Genomes:** Annotated consensus genomes for the ancient parvoviruses that gave rise to the EPVs, offering a reconstructed view of these viral ancestors.
 
