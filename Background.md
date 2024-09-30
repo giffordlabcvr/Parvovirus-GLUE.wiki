@@ -42,13 +42,13 @@ By comparing parvovirus genomes, researchers can gain insights into evolutionary
 
 4.  **Immune Evasion**: Identification of mutation hotspots and antigenic variation can inform vaccine development and understanding of viral evolution under immune pressure.
 
-5.  **Genomic Conservation**: Conserved regions important for viral function are identified for drug or vaccine targeting, while variable regions help understand viral adaptation.
+5.  **Functional Genomics**: Genomic comparisons highlight functional elements and protein structure-function relationships critical for viral replication.
 
-6.  **Vaccine & Therapeutic Development**: Identifying conserved elements aids in developing broad-spectrum vaccines, while optimizing gene therapy vectors (e.g., AAVs) through comparative analysis.
+6.  **Genomic Conservation**: Conserved regions important for viral function are identified for drug or vaccine targeting, while variable regions help understand viral adaptation.
 
-7.  **Epidemiology**: Genomic comparisons help track viral spread, detect emerging strains, and guide outbreak responses and vaccine updates.
+7.  **Vaccine & Therapeutic Development**: Identifying conserved elements aids in developing broad-spectrum vaccines, while optimizing gene therapy vectors (e.g., AAVs) through comparative analysis.
 
-8.  **Functional Genomics**: Genomic comparisons highlight functional elements and protein structure-function relationships critical for viral replication.
+8.  **Epidemiology**: Genomic comparisons help track viral spread, detect emerging strains, and guide outbreak responses and vaccine updates.
 
 9. **Paleovirology**: EVEs provide a historical record of past infections, and comparisons can reconstruct ancient viral genomes, revealing long-term viral evolution.
 
