@@ -28,7 +28,7 @@ In recent years, high-throughput sequencing and new metagenomic methods have led
 > **Top row**, left to right: [Masai giraffe](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Erythroparvovirus-Extension-Data) (*Giraffa camelopardalis tippelskirchii*), Tasmanian devil (*Sarcophilus harrisii*), elephants (*Elephantidae*), chinchilla (*Chinchilla lanigera*).  
 > **Bottom row**, left to right: Northern fur seals (*Callorhinus ursinus*), pit vipers (*Crotalinae*), Leadbetter's possum (*Gymnobelideus leadbeateri*), Transcaucasian mole vole (*Ellobius lutescens*).
 
-The availability of sequence data from a wide range of diverse parvovirus species provides unprecedented opportunities to utilise comparative approaches to investigate parvovirus biology. 
+The abundance of sequence data from a diverse array of parvovirus species offers unparalleled opportunities to employ comparative approaches for exploring parvovirus biology. 
 
 ### Comparative Genomics and Parvovirus Research
 
