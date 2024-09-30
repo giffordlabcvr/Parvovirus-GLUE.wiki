@@ -1,14 +1,17 @@
+## How Docker-Based GLUE Works
+
+GLUE is packaged into two Docker images:
+
+- **`cvrbioinformatics/gluetools-mysql`**: This image provides the MySQL database which GLUE will use along with some scripts for updating it. A container based on this image will provide GLUE with its persistent database storage, running in the background as a daemon.
+
+- **`cvrbioinformatics/gluetools`**: This image contains the GLUE engine software along with 3rd-party dependencies such as RAxML and MAFFT. Containers based on this image will be run transiently each time a GLUE interactive session is executed.
+
+
 ## Steps to Set Up Docker-Based GLUE
 
 ### 1. Install Docker
 
 Make sure you have Docker installed on your machine. Instructions for installing Docker can be found [here](https://docs.docker.com/get-docker/).
-
-**How Docker-Based GLUE Works**: GLUE is packaged into two Docker images:
-
-- **`cvrbioinformatics/gluetools-mysql`**: This image provides the MySQL database which GLUE will use along with some scripts for updating it. A container based on this image will provide GLUE with its persistent database storage, running in the background as a daemon.
-
-- **`cvrbioinformatics/gluetools`**: This image contains the GLUE engine software along with 3rd-party dependencies such as RAxML and MAFFT. Containers based on this image will be run transiently each time a GLUE interactive session is executed.
 
 ### 2. Set Up and Start a `gluetools-mysql` Container. 
 
