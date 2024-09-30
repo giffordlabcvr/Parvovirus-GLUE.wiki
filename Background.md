@@ -65,7 +65,7 @@ Parvovirus-GLUE is designed to support large-scale comparative genomic analyses 
 
 4.  **Genetic Variation Exploration**: Parvovirus-GLUE offers a standardized yet flexible system for defining genome feature coordinates, enabling researchers to explore genetic variation at a high resolution. Commands for querying amino acid frequencies can be used in combination with genome feature coordinates and the Parvovirus-GLUE data model, allowing for stratified analyses using 'where' clauses to filter and organize sequence data.
 
-5.  **Functional Genomics**: Genomic annotations within Parvovirus-GLUE allow researchers to identify and analyze functional elements, such as replication origins and regulatory regions. The platform helps link genomic variation to protein structure and function, shedding light on how specific mutations influence viral replication and pathogenicity.
+5.  **Functional Genomics**: Parvovirus-GLUE provides data and tools for exploring parvovirus genetic variation in relation to linked information (evolutionary history, protein structure and function, host . It  a platform for identify and analysing functional elements, and shedding light on how specific mutations influence viral replication and pathogenicity.
 
 6.  **Variation Scanning**: Parvovirus-GLUE provides a mechanism for defining sequence variations using regular expressions (REGEX) and scanning large datasets for the presence of these variations. This functionality is particularly useful for identifying specific mutations across consensus or reference sequences, as well as for analyzing deep sequencing data.
 
