@@ -1,6 +1,6 @@
-**Parvovirus-GLUE-EVE** extends Parvovirus-GLUE's **[core schema](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema) with custom tables for capturing EVE-specific data.
+**Parvovirus-GLUE-EVE** extends Parvovirus-GLUE's **[core schema](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema)** with custom tables for capturing EVE-specific data.
 
-Schema extensions are defined in **[this project build file](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/main/glue/build/core/parvoSchemaExtensionsPaleovirus.glue)**.
+These **[schema extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Project-Schema-Extensions)** are defined in **[this project build file](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/main/glue/build/core/parvoSchemaExtensionsPaleovirus.glue)**.
 
 The project-specific extensions comprise two **custom tables**:
 
