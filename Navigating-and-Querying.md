@@ -1,7 +1,3 @@
-## Project Interaction Overview for GLUE Users
-
-The **GLUE engine** is a powerful tool for managing virus sequence data resources. Its console-driven **command layer** serves as the public interface, enabling users or client programs to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows. This page explains how to navigate the GLUE environment, perform database queries, and export data.
-
 ### 1\. The GLUE Engine and Command Layer
 
 GLUE's **command layer** serves as the public interface, enabling users to manipulate data, extend the project's data schema, and integrate bioinformatics tools such as BLAST, RAxML, and MAFFT into their workflows.
