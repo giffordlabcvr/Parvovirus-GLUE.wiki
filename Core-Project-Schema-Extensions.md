@@ -1,6 +1,6 @@
 At the heart of each GLUE project is a **relational database** with an **[extensible schema](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema)**.
 
-**Parvovirus-GLUE** extends GLUE's **[core schema](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema)** with additional tables and data fields. These **[schema extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Project-Schema-Extensions)** are defined in **[this project build file](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoSchemaExtensions.glue)**.
+**Parvovirus-GLUE** extends GLUE's **[core schema](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema)** with additional tables and data fields. These schema extensions are defined in **[this project build file](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoSchemaExtensions.glue)**.
 
 ### Sequence table extensions
 
