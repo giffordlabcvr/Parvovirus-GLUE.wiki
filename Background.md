@@ -32,7 +32,7 @@ In recent years, high-throughput sequencing and new metagenomic methods have led
 
 **Comparative genomics** is a powerful approach for understanding the diversity, evolution, and functional biology of viruses. By comparing parvovirus genomes researchers can gain insights into evolutionary history, host-virus interactions, and mechanisms of pathogenicity. 
 
-1.  **Evolution & Phylogeny**: Genome comparisons allow reconstruction of virus evolutionary history.
+1.  **Evolution & Phylogeny**: Genome comparisons allow reconstruction of virus evolutionary history, and thereby facilitate understanding of parvovirus distribution and diversity.
 
 2.  **Host Range & Adaptation**: Comparisons cam identify viral traits for host specificity and adaptations that allow parvoviruses to infect new species.
 
