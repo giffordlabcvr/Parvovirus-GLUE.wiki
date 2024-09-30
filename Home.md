@@ -14,29 +14,19 @@ Key Features of Parvovirus-GLUE
 
 1.  **Comprehensive Genomic Database**: Parvovirus-GLUE integrates a curated collection of parvovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
 
-2.  **GLUE Framework Integration**: Built on the GLUE software framework, Parvovirus-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of parvoviruses.
+2.  **GLUE Framework Integration**: Built on the GLUE software framework, Parvovirus-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of parvoviruses. The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses. It supports customizable genomic analyses tailored to specific research questions, allowing flexibility in research design.
 
-3.  **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
+3.  **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses. The resource includes fully-annotated reference sequences for parvovirus species, serving as a reliable foundation for research. All sequences use the coordinate space of a chosen reference sequence, maintaining consistency across analyses. Alignments constructed at distinct taxonomic levels are linked via a common set of reference sequences, maintaining a standardized coordinate system for easy navigation of genomic relationships.
 
-4.  **Phylogenetic Structure**: Sequence data is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships easily.
+4.  **Phylogenetic Structure**: Sequence data is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships more completely.
 
 5.  **Rich Annotations**: Annotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
 
-6.  **Relational Data Structure**: The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses.
-
-7.  **Reusable Data Objects**: High-value data items, such as multiple sequence alignments, are prepared once and reused, enhancing efficiency.
-
-8.  **Customizable Comparative Genomics Tools**: Supports customizable genomic analyses tailored to specific research questions, allowing flexibility in research design.
+7.  **Reusable Data Objects**: High-value data items, such as multiple sequence alignments, can be reused, enhancing efficiency.
 
 9.  **Reproducible Workflows**: Designed to ensure reproducibility, Parvovirus-GLUE provides a platform for sharing standardized analyses, facilitating collaboration and transparent research practices.
 
 10. **Validation and Data Integrity**: Enforces high data integrity through cross-validation, ensuring reliable results.
-
-11. **Standardization of Genomic Coordinates**: All sequences use the coordinate space of a chosen reference sequence, maintaining consistency across analyses.
-
-12. **Predefined Reference Sequences**: Includes fully-annotated reference sequences for parvovirus species, serving as a reliable foundation for research.
-
-13. **Alignment Trees**: Links alignments constructed at distinct taxonomic levels, maintaining a standardized coordinate system for easy navigation of genomic relationships.
 
 
 ### Getting Started
