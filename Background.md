@@ -42,11 +42,11 @@ In recent years, high-throughput sequencing and new metagenomic methods have led
 
 5.  **Genomic Conservation**: Conserved regions important for viral function are identified for drug or vaccine targeting, while variable regions help understand viral adaptation.
 
-6.  **Functional Genomics**: Genomic comparisons highlight functional elements and protein structure-function relationships critical for viral replication.
+6.  **Vaccine & Therapeutic Development**: Identifying conserved elements aids in developing broad-spectrum vaccines, while optimizing gene therapy vectors (e.g., AAVs) through comparative analysis.
 
-7.  **Vaccine & Therapeutic Development**: Identifying conserved elements aids in developing broad-spectrum vaccines, while optimizing gene therapy vectors (e.g., AAVs) through comparative analysis.
+7.  **Epidemiology**: Genomic comparisons help track viral spread, detect emerging strains, and guide outbreak responses and vaccine updates.
 
-8.  **Epidemiology**: Genomic comparisons help track viral spread, detect emerging strains, and guide outbreak responses and vaccine updates.
+8.  **Functional Genomics**: Genomic comparisons highlight functional elements and protein structure-function relationships critical for viral replication.
 
 9. **Paleovirology**: EVEs provide a historical record of past infections, and comparisons can reconstruct ancient viral genomes, revealing long-term viral evolution.
 
