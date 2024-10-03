@@ -1,3 +1,35 @@
+### **How to use Parvovirus-GLUE - an example-driven tutorial**
+
+* * * * *
+
+This tutorial focuses on **carnivore amdoparvovirus 1** - also known as [**Aleutian mink disease virus (AMDV)**](https://en.wikipedia.org/wiki/Aleutian_disease). It comprises the following steps:
+
+1.  **Downloading** selected sequences from GenBank.
+2.  **Extracting** isolate data from GenBank files.
+3.  **Constructing an alignment** using a codon-aware method.
+4.  **Mapping feature coverage** of sequence members within an alignment.
+5.  **Reconstructing annotated phylogenetic trees**.
+
+If you're unclear about the ways in which Parvovirus-GLUE might be used, you may find it useful to skim through this tutorial.
+
+Alternatively, if you're committed to using Parvovirus-GLUE, we recommend you investigate the [**GLUE example project**](http://glue-tools.cvr.gla.ac.uk/#/exampleProject) before attempting this tutorial.
+
+### **Background 1: Carnivores, parvoviruses and the fur industry**
+
+* * * * *
+
+![Parvoviruses and the fur industry](file:///Users/robertgifford/Home/HUB-SCIENCE/PROJECTS/ACTIVE/PARVOVIRUS/Parvovirus-GLUE-website-old/website/assets/images/fur-trade-parvoviruses-header.png)
+
+> **Left to right**: stoat/ermine (*Mustela ermina*); Leonardo da Vinci's '[Lady with an Ermine](https://en.wikipedia.org/wiki/Lady_with_an_Ermine)' (1489--1491); North American mink (*Neovison vison*); Women posing with mink furs in the 1930s;
+
+Humans have established relatively close relationships with several carnivore species. But whereas some are kept as companion animals, others are hunted or farmed for meat or fur. In Europe, several [mustelid](https://en.wikipedia.org/wiki/Mustelidae) species have historically been hunted for fur, including European mink (*Mustela lutreola*), [ermine](https://en.wikipedia.org/wiki/Lady_with_an_Ermine) (*Mustela ermina*) and European polecat (*Mustela putorius*). However, the fur of the [North American mink](https://animaldiversity.org/accounts/Neovison_vison/) (*Neovison vison*) is considered superior in quality to all of these.
+
+Furthermore, while records of efforts to breed ermine (stoats) in captivity exist, these ventures have apparently been short-lived. By contrast, North American mink are extensively farmed. The first mink farms were founded in the 1860s, in Upstate New York, and farming of American mink was introduced into Europe in the early 1930s. The breeding of various fur colour mutants led to a boom in the mink industry in the two decades that followed.
+
+One unintended consequence of the post-war boom in mink farming was the introduction of American mink into Europe (as escaped animals took up residence in local habitats). American mink (hereafter referred to simply as 'mink') are now a relatively widespread invasive species in Europe.
+
+In the 1930s a severe disease emerged in farmed mink. This disease was originally identified in the Aleutian mink breed and was consequently named **Aleutian disease (AD)**. However, it was soon discovered to afflict American mink in general. AD is caused by an parvovirus in genus (*Amdoparvovirus*) called **Aleutian mink disease virus (AMDV)**. This virus was originally considered a species in its own right, but has recently been reclassified as a sublineage of carnivore amdoparvovirus 1. AD is presently considered the most important infectious disease affecting farm-raised mink.
+
 * * * * *
 
 ### AMDV-Related Parvoviruses in Wild vs. Farmed Carnivores**
