@@ -18,7 +18,7 @@ Alternatively, if you're committed to using Parvovirus-GLUE, we recommend you in
 
 * * * * *
 
-![Parvoviruses and the fur industry](file:///Users/robertgifford/Home/HUB-SCIENCE/PROJECTS/ACTIVE/PARVOVIRUS/Parvovirus-GLUE-website-old/website/assets/images/fur-trade-parvoviruses-header.png)
+![Parvoviruses and the fur industry](./images/fur-trade-parvoviruses-header.png)
 
 > **Left to right**: stoat/ermine (*Mustela ermina*); Leonardo da Vinci's '[Lady with an Ermine](https://en.wikipedia.org/wiki/Lady_with_an_Ermine)' (1489--1491); North American mink (*Neovison vison*); Women posing with mink furs in the 1930s;
 
