@@ -1,6 +1,6 @@
-### AMDV-Related Parvoviruses in Wild vs. Farmed Carnivores**
-
 * * * * *
+
+### AMDV-Related Parvoviruses in Wild vs. Farmed Carnivores**
 
 Infection with AMDV---or related amdoparvoviruses---is widespread in both wild and farmed mink. Related viruses have also been identified in several other carnivore species, including gray foxes, skunks, raccoon dogs, and red pandas. However, relatively little is known about amdoparvovirus infection biology in the natural environment or the broader distribution of these infections in wild species.
 
