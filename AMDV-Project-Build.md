@@ -1,6 +1,4 @@
-### **How to use Parvovirus-GLUE - an example-driven tutorial**
-
-* * * * *
+### Amdoparvovirus tutorial
 
 This tutorial focuses on **carnivore amdoparvovirus 1** - also known as [**Aleutian mink disease virus (AMDV)**](https://en.wikipedia.org/wiki/Aleutian_disease). It comprises the following steps:
 
