@@ -1,4 +1,4 @@
-### **Background 2: AMDV-Related Parvoviruses in Wild vs. Farmed Carnivores**
+### AMDV-Related Parvoviruses in Wild vs. Farmed Carnivores**
 
 * * * * *
 
