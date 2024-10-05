@@ -2,6 +2,8 @@ In the core project, a single 'master' reference sequence has been defined to re
 
 Tabular data summarising these reference sequences can be found [here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/core/parvo-ncbi-refseqs-side-data.tsv).
 
+We explicitly defined the locations of genome features on master reference sequences ([**see here**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue)).
+
 ### Subfamily Parvovirinae
 
 * * * * * 
@@ -41,6 +43,5 @@ Tabular data summarising these reference sequences can be found [here](https://g
 - **_Protoambidensovirus_**: Dipteran protoambidensovirus 1 ([**MK722617**](https://www.ncbi.nlm.nih.gov/nuccore/MK722617))
 - **_Scindoambidensovirus_**: Hemipteran scindoambidensovirus 1 ([**NC_004289**](https://www.ncbi.nlm.nih.gov/nuccore/NC_004289))
 
-We explicitly defined the locations of genome features on master reference sequences ([**see here**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue)).
 
 * * * * * 
