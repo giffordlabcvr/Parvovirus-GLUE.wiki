@@ -2,7 +2,9 @@ In the core project, a single 'master' reference sequence has been defined to re
 
 Tabular data summarising these reference sequences can be found [here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/core/parvo-ncbi-refseqs-side-data.tsv).
 
-#### **Subfamily Parvovirinae**
+### Subfamily Parvovirinae
+
+* * * * * 
 
 - **_Protoparvovirus_**: Carnivore protoparvovirus 1 ([**NC_001539**](https://www.ncbi.nlm.nih.gov/nuccore/NC_001539))
 - **_Aveparvovirus_**: Chicken parvovirus ([**NC_024452**](https://www.ncbi.nlm.nih.gov/nuccore/NC_024452))
@@ -14,14 +16,18 @@ Tabular data summarising these reference sequences can be found [here](https://g
 - **_Tetraparvovirus_**: Human parvovirus 4 ([**NC_007018**](https://www.ncbi.nlm.nih.gov/nuccore/NC_007018))
 - **_Artiparvovirus_**: Artibeus jamaicensis parvovirus 1 ([**NC_016752**](https://www.ncbi.nlm.nih.gov/nuccore/NC_016752))
 
-#### **Subfamily Hamaparvovirinae**
+#### Subfamily Hamaparvovirinae
+
+* * * * * 
 
 - **_Chaphamaparvovirus_**: Porcine parvovirus 7 ([**NC_040562**](https://www.ncbi.nlm.nih.gov/nuccore/NC_040562))
 - **_Ichthamaparvovirus_**: Syngnathus scovelli chapparvovirus ([**MN049932**](https://www.ncbi.nlm.nih.gov/nuccore/MN049932))
 - **_Brevidensoparvovirus_**: Aedes albopictus densovirus 2 ([**NC_004285**](https://www.ncbi.nlm.nih.gov/nuccore/NC_004285))
 - **_Penstyldensoparvovirus_**: Infectious hypodermal and hematopoietic necrosis virus ([**NC_002190**](https://www.ncbi.nlm.nih.gov/nuccore/NC_002190))
 
-#### **Subfamily Densoparvovirinae**
+#### Subfamily Densoparvovirinae
+
+* * * * * 
 
 - **_Ambidensovirus_**: Junonia coenia densovirus ([**NC_004284**](https://www.ncbi.nlm.nih.gov/nuccore/NC_004284))
 - **_Aquambidensovirus_**: Asteroid aquambidensovirus 1 ([**NC_038532**](https://www.ncbi.nlm.nih.gov/nuccore/NC_038532))
@@ -37,3 +43,4 @@ Tabular data summarising these reference sequences can be found [here](https://g
 
 We explicitly defined the locations of genome features on master reference sequences ([**see here**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue)).
 
+* * * * * 
