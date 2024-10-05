@@ -1,11 +1,15 @@
 ### Contents
 
+* * * * *
+
 - [Overview](#Overview)
 - [Advances in Parvovirus Discovery](#advances-in-parvovirus-discovery)
 - [Comparative Genomics and Parvovirus Research](#comparative-genomics-and-parvovirus-research)
 - [Parvovirus-GLUE and Comparative Genomics](#parvovirus-glue-and-comparative-genomics)
 
 ### Overview
+
+* * * * *
 
 **Parvovirus-GLUE**  is a specialized resource designed to facilitate comparative analysis of [parvovirus](https://www.sciencedirect.com/science/article/pii/S0065352718300575) genomes, built within the **GLUE** software framework.
 
@@ -19,6 +23,8 @@ The **GLUE** software framework provides an extensible platform for implementing
 
 ### Advances in Parvovirus Discovery 
 
+* * * * *
+
 In recent years, high-throughput sequencing and new metagenomic methods have led to the discovery of **numerous novel parvovirus species**. Furthermore, progress in whole genome sequencing (WGS) has revealed that DNA sequences derived from parvoviruses commonly occur in animal  genomes as **endogenous viral elements**. 
 
 ![Parvovirus EVEs](./images/parvo-paleovirus-header.png)
@@ -31,6 +37,8 @@ In recent years, high-throughput sequencing and new metagenomic methods have led
 The abundance of sequence data from a diverse array of parvovirus species offers unparalleled opportunities to employ comparative approaches for exploring parvovirus biology. 
 
 ### Comparative Genomics and Parvovirus Research
+
+* * * * *
 
 **Comparative genomics** is a powerful approach for understanding the diversity, evolution, and functional biology of viruses.
 By comparing parvovirus genomes, researchers can gain insights into evolutionary history, host-virus interactions, and mechanisms of pathogenicity.
