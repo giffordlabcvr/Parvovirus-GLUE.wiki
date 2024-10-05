@@ -1,4 +1,6 @@
-## How Docker-Based GLUE Works
+### How Docker-Based GLUE Works
+
+* * * * *
 
 GLUE is packaged into two Docker images:
 
@@ -7,7 +9,9 @@ GLUE is packaged into two Docker images:
 - **`cvrbioinformatics/gluetools`**: This image contains the GLUE engine software along with 3rd-party dependencies such as RAxML and MAFFT. Containers based on this image will be run transiently each time a GLUE interactive session is executed.
 
 
-## Steps to Set Up Docker-Based GLUE
+### Steps to Set Up Docker-Based GLUE
+
+* * * * *
 
 ### 1. Install Docker
 
@@ -92,3 +96,5 @@ You may wish to use .gluerc and .glue_history files from the host file system. T
 ```
 --volume /home/fred:/home/fred
 ```
+
+* * * * *
