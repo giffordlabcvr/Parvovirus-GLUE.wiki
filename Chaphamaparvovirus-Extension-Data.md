@@ -9,9 +9,13 @@ The diversity of chaphamaparvoviruses, as evidenced by their broad host range an
 
 ### Reference Sequences
 
+* * * * *
+
 Tabular data summarising chaphamaparvovirus species reference sequences can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/genus/chaphama-refseqs-side-data.tsv)**.
 
 ### Multiple Sequence Alignments
+
+* * * * *
 
 Multiple sequence alignments (MSAs) spanning complete chaphamaparvovirus genomes can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/alignments/internal/genus/parvovirinae/chaphama/chaphama-genome.aln.fna)**.
 
@@ -20,3 +24,5 @@ Multiple sequence alignments (MSAs) spanning complete chaphamaparvovirus genomes
 * **[Rep 78 tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/trees/genus-level/chaphama-root-rep78.export_nucs-MidpointRerooted.tree.pdf)**
 
 * **[VP1 tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/trees/genus-level/chaphama-root-vp1.export_nucs-MidpointRerooted.tree.pdf)**
+
+* * * * *
