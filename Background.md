@@ -63,6 +63,8 @@ By comparing parvovirus genomes, researchers can gain insights into evolutionary
 
 ### Parvovirus-GLUE and Comparative Genomics
 
+* * * * *
+
 Parvovirus-GLUE is designed to support large-scale comparative genomic analyses by providing standardized datasets and flexible analysis tools. These tools enable researchers to investigate parvovirus diversity, evolution, and biology across various species and strains. Key features include:
 
 1.  **Phylogenetic Analysis**: Integration with RAXML allows users to construct phylogenetic trees from genomic data. Pre-configured alignments and reference sequences enable precise control over how alignment partitions are composed, while complex phylogenetic workflows can be streamlined using GLUE command files, making advanced analyses more accessible.
