@@ -5,6 +5,7 @@
 3. **[[Requirements]]**
 4. **[Native Installation](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Native-Installation)**
 5. **[Docker Installation](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Docker-Installation)**
+6. **[[Usage Overview]]**
 
 ## GLUE Concepts
 
@@ -47,8 +48,6 @@
 8. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Phylogenies)**
 
 ## Usage
-
-1. **[[Usage Overview]]**
 
 
 ## Reference
