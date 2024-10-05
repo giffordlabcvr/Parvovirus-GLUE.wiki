@@ -2,6 +2,8 @@ Welcome to the **Parvovirus-GLUE** User Guide!
 
 ### Project Overview
 
+* * * * *
+
 Parvovirus-GLUE is a specialized resource designed to support the comparative analysis of [parvovirus](https://www.sciencedirect.com/science/article/pii/S0065352718300575) genomes.
 
 Parvoviruses are a diverse group of small DNA viruses that infect a wide range of species, including humans and animals. While many parvoviruses are significant pathogens, some are also being developed for therapeutic purposes.
@@ -9,6 +11,8 @@ Parvoviruses are a diverse group of small DNA viruses that infect a wide range o
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Parvovirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
 ### Key Features
+
+* * * * *
 
 1.  **Comprehensive Genomic Database**: Parvovirus-GLUE integrates a curated collection of parvovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
 
@@ -25,6 +29,8 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 
 ### Getting Started
 
+* * * * *
+
 To begin using Parvovirus-GLUE for comparative genomic analysis, follow these steps:
 
 1. **Install GLUE**: First, install the GLUE software framework, which forms the backbone of Parvovirus-GLUE. You can either opt for a native installation or use Docker, depending on your preferences and system setup.
@@ -34,3 +40,5 @@ To begin using Parvovirus-GLUE for comparative genomic analysis, follow these st
 3. **Optionally Build Genus Extensions**: Expanded sets of taxa comprehensively representing specific genera can be imported.
 
 4. **Build additional project layers**: Parvovirus-GLUE can be extended with additional project layers, which contain specific datasets and analysis tools. For example, the Parvovirus-GLUE-EVE extension integrates endogenous viral element (EVE) sequences derived from parvoviruses.
+
+* * * * *
