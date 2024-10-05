@@ -27,7 +27,7 @@ The `sequence` table of GLUE's core schema was extended to include the following
 
 ### Fields included in `refcon_data` Table 
 
-A custom table was defined to capture eHBV reference and consensus sequence-associated information, as follows:
+A custom table was defined to capture EPV reference and consensus sequence-associated information, as follows:
 
 | Parameter                  | Type      | Definition                                      |
 |----------------------------|-----------|-------------------------------------------------|
