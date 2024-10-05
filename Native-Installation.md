@@ -37,6 +37,8 @@ GLUE>
 
 ### Local Build Option 
 
+* * * * *
+
 If you prefer to build the project locally from scratch, follow these steps:
 
 1. **Navigate to the Parvovirus-GLUE Directory** 
@@ -49,6 +51,7 @@ If you prefer to build the project locally from scratch, follow these steps:
    Mode path: /
    GLUE> run file buildCoreProject.glue
 ```
+
 
 4. **Build Genus-Level Extension Projects**: To incorporate a more extensive set of species run the following command:
 
