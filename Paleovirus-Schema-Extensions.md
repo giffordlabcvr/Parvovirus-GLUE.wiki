@@ -1,5 +1,7 @@
 ### Overview
 
+* * * * * 
+
 **Parvovirus-GLUE-EVE** extends Parvovirus-GLUE's schema with custom tables for capturing EVE-specific data.
 
 These are defined in **[this project build file](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/main/glue/build/core/parvoSchemaExtensionsPaleovirus.glue)**.
@@ -13,6 +15,8 @@ The project-specific extensions comprise two **custom tables**:
 Both these custom tables are linked to the main `sequence` table via the 'sequenceID' field.
 
 ### Extensions to `sequence` Table
+
+* * * * * 
 
 The `sequence` table of GLUE's core schema was extended to include the following additional fields:
 
@@ -39,6 +43,8 @@ A custom table was defined to capture eHBV reference and consensus sequence-asso
 
 ### Locus Data table
 
+* * * * * 
+
 A custom table was defined to capture EFV locus-associated information, as follows:
 
 | Parameter                  | Type      | Definition                                      |
@@ -55,3 +61,6 @@ A custom table was defined to capture EFV locus-associated information, as follo
 | *host_superorder*          | VARCHAR   | Taxonomic superorder of the host                |
 | *host_order*               | VARCHAR   | Taxonomic order of the host                     |
 | *host_family*              | VARCHAR   | Taxonomic family of the host                    |
+
+
+* * * * * 
