@@ -1,5 +1,7 @@
 ### Overview
 
+* * * * *
+
 Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Interacting-with-Projects)**.
 
 Further GLUE command functionality is available via **[Modules](http://glue-tools.cvr.gla.ac.uk/#modules)**, which provide built-in functionality customizable for each project. 
@@ -7,6 +9,8 @@ Further GLUE command functionality is available via **[Modules](http://glue-tool
 Users may also create project-specific functionality via the **[Scripting Layer](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Scripting-Layer)**.
 
 ### Core GLUE Commands
+
+* * * * *
 
 The core set of GLUE commands supports operations such as:
 
@@ -17,6 +21,8 @@ The core set of GLUE commands supports operations such as:
 
 ### Module-Based Functionality
 
+* * * * *
+
 GLUE’s extensive module-based functionality includes:
 
 -   Importing sequences into the database from NCBI Nucleotide
@@ -25,4 +31,4 @@ GLUE’s extensive module-based functionality includes:
 -   Assigning genotypes to sequences using a maximum-likelihood-based method
 -   Exporting sequences or alignments from the database for external use
 
-
+* * * * *
