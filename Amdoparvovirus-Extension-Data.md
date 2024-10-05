@@ -1,5 +1,7 @@
 ### Background
 
+* * * * *
+
 Amdoparvoviruses are a genus within the subfamily *Parvovirinae*. They are known for infecting mammals, particularly carnivores. 
 
 The type species was originally called **Aleutian mink disease virus (AMDV)** – hence the genus name. However, AMDV is now considered to represent a variant of the renamed species Carnivore amdoparvovirus 1. 
@@ -10,14 +12,22 @@ AMDV infection is known to be widespread in wild mink as well as in farmed anima
 
 ### Reference Sequences
 
+* * * * *
+
 Tabular data summarising amdoparvovirus species reference sequences can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/genus/amdo-refseqs-side-data.tsv)**.
 
 ### Multiple Sequence Alignments
+
+* * * * *
 
 Multiple sequence alignments (MSAs) spanning complete amdoparvovirus genomes can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/alignments/internal/genus/parvovirinae/amdo/amdo-genome.aln.fna)**.
 
 ### Phylogenies
 
+* * * * *
+
 * **[Rep 78 tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/trees/genus-level/amdo-root-rep78.export_nucs-MidpointRerooted.tree.pdf)**
 
 * **[VP1 tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/trees/genus-level/amdo-root-vp1.export_nucs-MidpointRerooted.tree.pdf)**
+
+* * * * *
