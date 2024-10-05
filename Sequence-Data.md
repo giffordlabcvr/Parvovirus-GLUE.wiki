@@ -16,7 +16,7 @@ Tabular data summarising these reference sequences can be found [here](https://g
 - **_Tetraparvovirus_**: Human parvovirus 4 ([**NC_007018**](https://www.ncbi.nlm.nih.gov/nuccore/NC_007018))
 - **_Artiparvovirus_**: Artibeus jamaicensis parvovirus 1 ([**NC_016752**](https://www.ncbi.nlm.nih.gov/nuccore/NC_016752))
 
-#### Subfamily Hamaparvovirinae
+### Subfamily Hamaparvovirinae
 
 * * * * * 
 
@@ -25,7 +25,7 @@ Tabular data summarising these reference sequences can be found [here](https://g
 - **_Brevidensoparvovirus_**: Aedes albopictus densovirus 2 ([**NC_004285**](https://www.ncbi.nlm.nih.gov/nuccore/NC_004285))
 - **_Penstyldensoparvovirus_**: Infectious hypodermal and hematopoietic necrosis virus ([**NC_002190**](https://www.ncbi.nlm.nih.gov/nuccore/NC_002190))
 
-#### Subfamily Densoparvovirinae
+### Subfamily Densoparvovirinae
 
 * * * * * 
 
