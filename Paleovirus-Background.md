@@ -1,4 +1,6 @@
-### Endogenous Parvoviruses & Their Research Implications
+### Endogenous Parvoviruses
+
+* * * * * 
 
 Whole genome sequencing has revealed that DNA sequences derived from parvoviruses are present within vertebrate genomes. These ‘**endogenous parvoviral elements**’ (EPVs) are thought to have originated via ‘germline incorporation’ events in which parvovirus DNA sequences were integrated into chromosomal DNA of germline cells and subsequently inherited as novel host alleles.
 
@@ -11,6 +13,8 @@ Whole genome sequencing has revealed that DNA sequences derived from parvoviruse
 * **EVE discovery**: Using the EPV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel EPV elements.
 
 ### What the Parvovirus-GLUE EVE Extension Offers:
+
+* * * * * 
 
 The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-EVE)** project is designed to provide a comprehensive and accessible resource for the analysis of EPV sequences. Key features include:
 
@@ -26,4 +30,4 @@ The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-E
 
 - **Evolutionary Phylogenies:** Phylogenetic trees illustrating the evolutionary relationships between EPV sequences and extant parvoviruses, shedding light on the long-term co-evolution of these viruses with their hosts.
 
-
+* * * * * 
