@@ -6,6 +6,7 @@
 - [Advances in Parvovirus Discovery](#advances-in-parvovirus-discovery)
 - [Comparative Genomics and Parvovirus Research](#comparative-genomics-and-parvovirus-research)
 - [Parvovirus-GLUE and Comparative Genomics](#parvovirus-glue-and-comparative-genomics)
+- [Parvovirus-GLUE and Comparative Genomics](#supporting-open-science-and-collaboration)
 
 ### Overview
 
@@ -85,7 +86,7 @@ Parvovirus-GLUE is designed to support large-scale comparative genomic analyses 
 
 By offering these features, Parvovirus-GLUE provides researchers with the tools needed to address a wide range of comparative genomics questions, from evolutionary studies to epidemiological tracking, all within a unified and flexible framework.
 
-### Supporting Open Science & Collaboration
+### Supporting Open Science and Collaboration
 
 * * * * *
 
