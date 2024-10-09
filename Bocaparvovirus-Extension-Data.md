@@ -2,7 +2,7 @@
 
 * * * * *
 
-<img src="images/bocaparvovirus3.png" align="right" alt="" width="200"/>
+<img src="images/bocaparvovirus2.png" align="right" alt="" width="250"/>
 
 Bocaparvoviruses infect a variety of mammalian hosts, including humans, and have drawn attention for their potential roles in animal and human disease.
 
