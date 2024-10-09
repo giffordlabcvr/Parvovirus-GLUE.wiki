@@ -6,7 +6,7 @@
 - [Advances in Parvovirus Discovery](#advances-in-parvovirus-discovery)
 - [Comparative Genomics and Parvovirus Research](#comparative-genomics-and-parvovirus-research)
 - [Parvovirus-GLUE and Comparative Genomics](#parvovirus-glue-and-comparative-genomics)
-- [Parvovirus-GLUE and Comparative Genomics](#supporting-open-science-and-collaboration)
+- [Supporting Open Science and Collaboration](#supporting-open-science-and-collaboration)
 
 ### Overview
 
