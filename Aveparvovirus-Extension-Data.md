@@ -1,7 +1,5 @@
 ### Background
 
-* * * * *
-
 <img src="images/aveparvovirus-black1.png" align="right" alt="" width="250"/>
 
 Aveparvoviruses are a genus within the *Parvoviridae* family, specifically classified under the *Parvovirinae* subfamily. This genus is primarily associated with avian hosts, particularly birds, and is of interest due to its potential implications in avian health and disease. Aveparvoviruses lack the PLA2 motif in their VP1 proteins.
