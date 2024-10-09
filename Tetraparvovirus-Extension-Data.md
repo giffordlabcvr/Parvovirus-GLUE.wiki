@@ -2,7 +2,7 @@
 
 * * * * *
 
-<img src="images/tetraparvovirus.png" align="right" alt="" width="280"/>
+<img src="images/copiparvovirus2.png" align="right" alt="" width="280"/>
 
 **Tetraparvoviruses** are a genus within the *Parvoviridae* family, specifically part of the *Parvovirinae* subfamily, which encompasses viruses that infect vertebrates. They are distinguished from other parvoviruses by their unique genomic and host characteristics. Tetraparvoviruses are known for their ability to infect mammals, including humans and bats, though their clinical significance and epidemiological impact are still being explored.
 
