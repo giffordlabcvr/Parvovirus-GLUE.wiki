@@ -6,7 +6,7 @@
 
 Amdoparvoviruses are a genus within the subfamily *Parvovirinae*. They are known for infecting mammals, particularly carnivores. 
 
-The type species was originally called **Aleutian mink disease virus (AMDV)** – hence the genus name. However, AMDV is now considered to represent a variant of the renamed species Carnivore amdoparvovirus 1. 
+The type species was originally called **Aleutian mink disease virus (AMDV)** – hence the genus name. However, AMDV is now considered to represent a variant of the renamed species *Carnivore amdoparvovirus 1*. 
 
 AMDV causes an immune complex-associated progressive syndrome in American mink (*Neovison vison*) called Aleutian disease (AD) which is considered to be one of the most important infectious diseases affecting farm-raised mink.
 
