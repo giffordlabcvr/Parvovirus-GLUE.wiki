@@ -2,6 +2,8 @@
 
 * * * * *
 
+<img src="images/protoparvovirus.png" align="right" alt="" width="250"/>
+
 Protoparvoviruses are a genus of small, non-enveloped viruses in the *Parvoviridae* family that primarily infect mammals. The genus includes important veterinary pathogens as well as viruses that are being explored for therapeutic applications.
 
 Notable pathogens in this group include canine parvovirus (CPV) responsible for severe gastrointestinal illness in dogs, especially puppies, and feline panleukopenia virus (FPV): a related virus that causes disease in cats, characterized by a depletion of white blood cells and severe gastrointestinal symptoms.
