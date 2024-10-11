@@ -36,7 +36,7 @@
 8. **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Aveparvovirus-Extension-Data)**
 9. **[Chaphamaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Chaphamaparvovirus-Extension-Data)**
 
-## Paleovirus Project
+## EVE Extension
 
 1. **[Background](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Schema-Extensions)** 
