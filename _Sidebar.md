@@ -40,12 +40,12 @@
 
 1. **[Background](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Project-Schema-Extensions)** 
-3. **[Sequence Data](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Sequences)**
-4. **[Reference Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
-5. **[Metadata](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Metadata)**
-6. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-MSAs)**
-7. **[Nomenclature](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Nomenclature)**
-8. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Phylogenies)**
+3. **[Sequence Data](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Sequences)**
+4. **[Reference Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Reference-Sequences)**
+5. **[Metadata](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Metadata)**
+6. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-MSAs)**
+7. **[Nomenclature](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Nomenclature)**
+8. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Phylogenies)**
 
 ## Usage
 
