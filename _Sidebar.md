@@ -39,7 +39,7 @@
 ## EVE Extension
 
 1. **[Background](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Project-Background)**
-2. **[Schema Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Schema-Extensions)** 
+2. **[Schema Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Project-Schema-Extensions)** 
 3. **[Sequence Data](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Sequences)**
 4. **[Reference Sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
 5. **[Metadata](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Metadata)**
