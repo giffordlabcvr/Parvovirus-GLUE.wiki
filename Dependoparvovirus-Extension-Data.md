@@ -2,7 +2,7 @@
 
 * * * * *
 
-<img src="images/dependoparvovirus-black1.png" align="right" alt="" width="250"/>
+<img src="images/dependoparvovirus-black2.png" align="right" alt="" width="250"/>
 
 Dependoparvoviruses are a genus within the subfamily *Parvovirinae*. They possess a remarkably broad host range encompassing all major amniote vertebrate lineages from squamate reptiles to primates.
 
