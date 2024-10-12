@@ -1,3 +1,9 @@
+### Parvoviruses
+
+Jager MC, Tomlinson JE, Lopez-Astacio RA, Parrish CR, and GR Van de Walle. **(2021)**  
+Small but mighty: old and new parvoviruses of veterinary significance.  
+*Virol J.* [view](https://doi.org/10.1186/s12985-021-01677-y)  
+
 ### Endogenous Parvoviruses
 
 Campbell M, Loncar S, Gifford RJ, Kotin R, and RJ Gifford **(2022)**  
