@@ -43,6 +43,6 @@ To begin using Parvovirus-GLUE for comparative genomic analysis, follow these st
 
 3. **Optionally Build Genus Extensions**: Expanded sets of taxa comprehensively representing specific genera can be imported.
 
-4. **Build additional project layers**: Parvovirus-GLUE can be extended with additional project layers, which contain specific datasets and analysis tools. For example, the Parvovirus-GLUE-EVE extension integrates endogenous viral element (EVE) sequences derived from parvoviruses.
+4. **Build additional project layers**: Parvovirus-GLUE can be extended with additional project layers, which contain specific datasets and analysis tools. For example, the **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Project-Background)** extension integrates endogenous viral element (EVE) sequences derived from parvoviruses.
 
 * * * * *
