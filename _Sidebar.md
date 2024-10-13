@@ -25,7 +25,7 @@
 
 ## Genus-Level Extensions
 
-*Parvovirinae*
+### *Parvovirinae*
 
 1. **[Amdoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Amdoparvovirus-Extension-Data)**
 2. **[Dependoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Dependoparvovirus-Extension-Data)**
@@ -35,7 +35,10 @@
 6. **[Tetraparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Tetraparvovirus-Extension-Data)**
 7. **[Bocaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Bocaparvovirus-Extension-Data)**
 8. **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Aveparvovirus-Extension-Data)**
-9. **[Chaphamaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Chaphamaparvovirus-Extension-Data)**
+
+### *Hamaparvovirinae*
+
+1. **[Chaphamaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Chaphamaparvovirus-Extension-Data)**
 
 ## EVE Extension
 
