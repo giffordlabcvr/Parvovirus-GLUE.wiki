@@ -13,7 +13,7 @@
 * * * * *
 
 
-<img src="images/header.png" align="right" alt="" width="350"/>
+<img src="images/header.png" align="right" alt="" width="380"/>
 
 **Parvovirus-GLUE**  is a specialized resource designed to facilitate comparative analysis of [parvovirus](https://www.sciencedirect.com/science/article/pii/S0065352718300575) genomes, built within the **GLUE** software framework.
 
