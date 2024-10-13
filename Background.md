@@ -12,6 +12,9 @@
 
 * * * * *
 
+
+<img src="images/header.png" align="right" alt="" width="350"/>
+
 **Parvovirus-GLUE**  is a specialized resource designed to facilitate comparative analysis of [parvovirus](https://www.sciencedirect.com/science/article/pii/S0065352718300575) genomes, built within the **GLUE** software framework.
 
 Parvoviruses are a diverse group of small, non-enveloped DNA viruses that infect a wide variety of animal species, including many that are of significant medical and veterinary importance. The parvovirus family encompasses **numerous pathogens** affecting humans and domesticated animals, causing diseases such as [canine parvoviral enteritis](https://www.vet.cornell.edu/departments-centers-and-institutes/baker-institute/our-research/canine-parvovirus) and [parvovirus B19](https://www.cdc.gov/parvovirusb19/).
