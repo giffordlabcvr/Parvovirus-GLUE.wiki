@@ -39,7 +39,7 @@
 
 ### *Hamaparvovirinae*
 
-1. **[Chaphamaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Chaphamaparvovirus-Extension-Data)**
+- **[Chaphamaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Chaphamaparvovirus-Extension-Data)**
 
 ## EVE Extension
 
