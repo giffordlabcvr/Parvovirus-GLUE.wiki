@@ -27,14 +27,15 @@
 
 ### *Parvovirinae*
 
-1. **[Amdoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Amdoparvovirus-Extension-Data)**
-2. **[Dependoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Dependoparvovirus-Extension-Data)**
-3. **[Erythroparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Erythroparvovirus-Extension-Data)**
-4. **[Protoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Protoparvovirus-Extension-Data)**
-5. **[Copiparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Copiparvovirus-Extension-Data)**
-6. **[Tetraparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Tetraparvovirus-Extension-Data)**
-7. **[Bocaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Bocaparvovirus-Extension-Data)**
-8. **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Aveparvovirus-Extension-Data)**
+- **[Amdoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Amdoparvovirus-Extension-Data)**
+- **[Dependoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Dependoparvovirus-Extension-Data)**
+- **[Erythroparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Erythroparvovirus-Extension-Data)**
+- **[Protoparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Protoparvovirus-Extension-Data)**
+- **[Copiparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Copiparvovirus-Extension-Data)**
+- **[Tetraparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Tetraparvovirus-Extension-Data)**
+- **[Bocaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Bocaparvovirus-Extension-Data)**
+- **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Aveparvovirus-Extension-Data)**
+
 
 ### *Hamaparvovirinae*
 
