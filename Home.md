@@ -8,7 +8,7 @@ Welcome to the **Parvovirus-GLUE** User Guide!
 
 <img src="images/dependoparvovirus-black1.png" align="right" alt="" width="250"/>
 
-Parvovirus-GLUE is a specialized resource designed to support comparative analysis of [parvovirus](https://www.sciencedirect.com/science/article/pii/S0065352718300575) genomes.
+**Parvovirus-GLUE** is a specialized resource designed to support comparative analysis of [parvovirus](https://www.sciencedirect.com/science/article/pii/S0065352718300575) genomes.
 
 Parvoviruses are a diverse group of small DNA viruses that infect a very wide range of animal species, including humans. While many parvoviruses are significant pathogens, some are also being developed for therapeutic purposes.
 
