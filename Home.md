@@ -41,7 +41,7 @@ To begin using Parvovirus-GLUE for comparative genomic analysis, follow these st
 
 2. **Download and Import the Core Project**: Once GLUE is installed, download the Parvovirus-GLUE core project, which contains the essential parvovirus sequences, annotations, and alignment data. After downloading, import the core project into GLUE to start working with the data.
 
-3. **Optionally Build Genus Extensions**: Expanded sets of taxa comprehensively representing specific genera can be imported.
+3. **Optionally Build Genus Extensions**: Expanded sets of taxa comprehensively representing specific genera can optionally be added to the project.
 
 4. **Build additional project layers**: Parvovirus-GLUE can be extended with additional project layers, which contain specific datasets and analysis tools. For example, the **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Project-Background)** extension integrates endogenous viral element (EVE) sequences derived from parvoviruses.
 
