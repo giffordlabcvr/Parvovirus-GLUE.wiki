@@ -165,22 +165,6 @@ Alignments found: 29
     -   The rows are grouped by their parent alignment, and within each group, the specific alignments are listed along with their clade category.
 
 
-### 4\. GLUE Modules
-
-* * * * *
-
-A significant amount of functionality in the command layer is provided via the "**module**" mechanism. The current release of the GLUE engine includes more than [40 module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference), all documented online. When a module is created, the associated commands for that module type become available.
-
-Modules are stored as data objects, each containing a configuration document that modulates the operation of its commands. This flexibility allows module functionality to be customized for each project. For example, module commands can:
-
--   Work with or update the project dataset.
--   Operate on data obtained from the local file system or attached to incoming web requests.
--   Interface with external bioinformatics programs such as BLAST+.
-
-Modules help adapt built-in functionality on a per-project basis, facilitating a wide range of operations.
-
-
-
 * * * * *
 
 
