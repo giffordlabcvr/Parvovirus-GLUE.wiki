@@ -1,8 +1,10 @@
-## Overview
+### Overview
+
+* * * * * 
 
 **Lentivirus-GLUE-ERV** extends Lentivirus-GLUE's schema with custom tables for capturing ERV-specific data.
 
-These are defined in **[this project build file](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/glue/build/core/parvoSchemaExtensionsPaleovirus.glue)**.
+These are defined in **[this project build file](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/glue/build/core/lentiSchemaExtensionsPaleovirus.glue)**.
 
 The project-specific extensions comprise two **custom tables**:
 
@@ -12,7 +14,9 @@ The project-specific extensions comprise two **custom tables**:
 
 Both these custom tables are linked to the main `sequence` table via the 'sequenceID' field.
 
-## Extensions to `sequence` Table
+### Extensions to `sequence` Table
+
+* * * * * 
 
 The `sequence` table of GLUE's core schema was extended to include the following additional fields:
 
@@ -21,7 +25,9 @@ The `sequence` table of GLUE's core schema was extended to include the following
 | *refcon_data*        | LINK      | Link to the refcon_data table containing summary information about individual eHBV insertions |
 | *locus_data*         | LINK      | Link to the locus_data table containing eHBV locus-specific information               |
 
-## Fields included in `refcon_data` Table 
+### Fields included in `refcon_data` Table 
+
+* * * * * 
 
 A custom table was defined to capture ERV reference and consensus sequence-associated information, as follows:
 
@@ -37,7 +43,9 @@ A custom table was defined to capture ERV reference and consensus sequence-assoc
 | *intergenic*                | BOOLEAN   | Whether the insertion is intergenic              |
 | *intronic*                  | BOOLEAN   | Whether the insertion is intronic                |
 
-## Locus Data table
+### Locus Data table
+
+* * * * * 
 
 A custom table was defined to capture EFV locus-associated information, as follows:
 
