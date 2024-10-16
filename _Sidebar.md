@@ -57,5 +57,6 @@
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
 3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
 4. **[Related Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Related-Publications)**
+5. **[ICTV *Parvoviridae*](https://ictv.global/report/chapter/parvoviridae/parvoviridae)**
 
 * * * * *
