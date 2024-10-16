@@ -60,5 +60,9 @@
 
 ## Reference
 
-1. **[Related Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Related-Publications)**
+1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
+2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
+3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
+4. **[Related Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Related-Publications)**
 
+* * * * *
