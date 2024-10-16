@@ -23,6 +23,7 @@
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
 5. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Parvovirus%E2%80%90GLUE-Alignment-Tree)**
+6. **[Project Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Parvovirus%E2%80%90GLUE-Alignment-Tree)**
 
 ## Usage
 
@@ -39,6 +40,8 @@
 - **[Bocaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Bocaparvovirus-Extension-Data)**
 - **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Aveparvovirus-Extension-Data)**
 - **[Chaphamaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Chaphamaparvovirus-Extension-Data)**
+
+## Species-Level Extensions
 
 ## EVE Extension
 
