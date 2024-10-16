@@ -10,7 +10,7 @@
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema)**
-2. **[[Interacting with Projects]]**
+2. **[[Command Layer]]**
 3. **[[Modules]]**
 4. **[Alignment Tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Alignment-Tree)**
 5. **[[Variations]]**
