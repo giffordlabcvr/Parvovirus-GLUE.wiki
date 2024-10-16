@@ -42,6 +42,11 @@
 
 - **[Chaphamaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Chaphamaparvovirus-Extension-Data)**
 
+
+## Usage
+
+1. **[Interacting with Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Interacting-With-Projects)**
+
 ## EVE Extension
 
 1. **[Background](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Project-Background)**
@@ -52,10 +57,6 @@
 6. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-MSAs)**
 7. **[Nomenclature](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Nomenclature)**
 8. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Phylogenies)**
-
-## Usage
-
-1. **[[Interacting with Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Interacting-With-Projects)**
 
 ## Reference
 
