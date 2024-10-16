@@ -65,7 +65,9 @@ Different command modes allow different sets of commands to be entered. While so
 
 The command mode hierarchy represents data object containment. The path associated with each mode specifies its position in the hierarchy. The [exit](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/exit) command changes the current mode to the parent mode within the hiearchy. If you are at one of the modes inside project mode, you can return to project mode using the [project-mode](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/project-mode) command. Similarly, you can return to root mode from anywhere in the hierarchy using the [root-mode](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root/command/root-mode) command.
 
-## Automatic command completion
+### Automatic command completion
+
+* * * * *
 
 Navigate into "/project/example" mode, enter "list f" on the command line and press the <Tab> key:
 
