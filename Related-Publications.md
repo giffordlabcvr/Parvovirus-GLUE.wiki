@@ -46,8 +46,8 @@ Singer JB, Thomson EC, McLauchlan J, Hughes J, and RJ Gifford **(2018)**
 GLUE: A flexible software system for virus sequence data.  
 *BMC Bioinformatics* [view](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2459-9)  
 
-Zhu H, Dennis T, Hughes J, and RJ Gifford **(2018)**  
-Database-integrated genome screening (DIGS): exploring genomes heuristically using sequence similarity search tools and a relational database. [preprint](https://www.biorxiv.org/content/early/2018/04/25/246835)
+Blanco-Melo, D., et al. (2024). **A novel approach to exploring the dark genome and its application to mapping of the vertebrate virus fossil record.** *Genome Biology*, 25, Article number: 120. 
+[view](https://doi.org/10.1186/s13059-024-03258-y)
 
 ### Nomenclature 
 
