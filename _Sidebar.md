@@ -41,8 +41,6 @@
 - **[Aveparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Aveparvovirus-Extension-Data)**
 - **[Chaphamaparvovirus](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Chaphamaparvovirus-Extension-Data)**
 
-## Species-Level Extensions
-
 ## EVE Extension
 
 1. **[Background](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Project-Background)**
