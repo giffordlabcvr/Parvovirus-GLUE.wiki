@@ -4,7 +4,7 @@ Tabular data summarising these reference sequences can be found [here](https://g
 
 We explicitly defined the locations of genome features on master reference sequences ([**see here**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue)).
 
-### Subfamily Parvovirinae
+### Subfamily Parvovirinae Master Reference Sequences
 
 * * * * * 
 
@@ -18,7 +18,7 @@ We explicitly defined the locations of genome features on master reference seque
 - **_Tetraparvovirus_**: Human parvovirus 4 ([**NC_007018**](https://www.ncbi.nlm.nih.gov/nuccore/NC_007018))
 - **_Artiparvovirus_**: Artibeus jamaicensis parvovirus 1 ([**NC_016752**](https://www.ncbi.nlm.nih.gov/nuccore/NC_016752))
 
-### Subfamily Hamaparvovirinae
+### Subfamily Hamaparvovirinae Master Reference Sequences
 
 * * * * * 
 
@@ -27,7 +27,7 @@ We explicitly defined the locations of genome features on master reference seque
 - **_Brevidensoparvovirus_**: Aedes albopictus densovirus 2 ([**NC_004285**](https://www.ncbi.nlm.nih.gov/nuccore/NC_004285))
 - **_Penstyldensoparvovirus_**: Infectious hypodermal and hematopoietic necrosis virus ([**NC_002190**](https://www.ncbi.nlm.nih.gov/nuccore/NC_002190))
 
-### Subfamily Densoparvovirinae
+### Subfamily Densoparvovirinae Master Reference Sequences
 
 * * * * * 
 
