@@ -1,10 +1,14 @@
 ### Parvoviruses
 
+* * * * *
+
 Jager MC, Tomlinson JE, Lopez-Astacio RA, Parrish CR, and GR Van de Walle. **(2021)**  
 Small but mighty: old and new parvoviruses of veterinary significance.  
 *Virol J.* [view](https://doi.org/10.1186/s12985-021-01677-y)  
 
 ### Endogenous Parvoviruses
+
+* * * * *
 
 Campbell M, Loncar S, Gifford RJ, Kotin R, and RJ Gifford **(2022)**  
 Comparative analysis reveals the long-term co-evolutionary history of parvoviruses and vertebrates.  
@@ -42,6 +46,8 @@ Parvovirus-derived endogenous viral elements in two South American rodent genome
 
 ### Software
 
+* * * * *
+
 Singer JB, Thomson EC, McLauchlan J, Hughes J, and RJ Gifford **(2018)**  
 GLUE: A flexible software system for virus sequence data.  
 *BMC Bioinformatics* [view](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2459-9)  
@@ -51,7 +57,10 @@ Blanco-Melo, D., et al. (2024). **A novel approach to exploring the dark genome 
 
 ### Nomenclature 
 
+* * * * *
+
 Gifford RJ, Blomberg B, Coffin JM, Fan H, Heidmann T, Mayer J, Stoye J, Tristem M, and WE Johnson **(2018)**  
 Nomenclature for endogenous retrovirus (ERV) loci.  
 *Retrovirology* [view](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1)  
 
+* * * * *
