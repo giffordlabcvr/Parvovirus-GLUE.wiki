@@ -2,32 +2,34 @@
 
 * * * * * 
 
-Whole genome sequencing has revealed that DNA sequences derived from parvoviruses are present within vertebrate genomes. These ‘**endogenous parvoviral elements**’ (EPVs) are thought to have originated via ‘germline incorporation’ events in which parvovirus DNA sequences were integrated into chromosomal DNA of germline cells and subsequently inherited as novel host alleles.
+Whole genome sequencing has uncovered DNA sequences derived from parvoviruses within the genomes of vertebrates. These sequences, known as '**endogenous parvoviral elements**' (EPVs), are believed to have originated through 'germline incorporation' events, where parvovirus DNA integrated into the chromosomal DNA of germline cells and was subsequently inherited as part of the host's genome.
 
-* **Evolution**: EVEs provide insights into the long-term evolutionary history of virus groups, which greatly influences how we understand their biology. 
+EPVs offer a unique window into the long-term interactions between parvoviruses and their vertebrate hosts. They provide insights into evolutionary processes, viral discovery, and the role of viral elements in host genomics. The key areas of interest when studying EPVs include:
 
-* **Genomics**: Some EPVs may have, or have had, functional roles as host alleles. The prevalence of multicopy EPV lineages in some species suggests that germline incorporation of parvovirus sequences might have significantly influenced the evolution of host genomes.
+-   **Evolution:** EPVs reveal important information about the evolutionary history of parvoviruses, shaping our understanding of their biology and how they have co-evolved with hosts over millions of years.
 
-* **Virus discovery**: When new parvovirus species are identified, inclusion of EVEs in phylogenetic analyses can provide useful contextual information. Addionally, the EPV sequences collated here can be used to exclude any potential 'false positive' hits that arise in metagenomics-driven virus discovery efforts (i.e. sequences that seem to represent new parvoviruses but in fact derive from genomic DNA).
+-   **Genomics:** Some EPVs may have had functional roles as host alleles, influencing the evolution of the host genome. The prevalence of multicopy EPV lineages in certain species suggests that the germline incorporation of parvovirus sequences could have had significant evolutionary impacts.
 
-* **EVE discovery**: Using the EPV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel EPV elements.
+-   **Virus discovery:** Including EPVs in phylogenetic analyses when identifying new parvovirus species provides important context. Additionally, EPV sequences help exclude potential 'false positives' in metagenomics-driven virus discovery efforts, where sequences that seem to represent novel parvoviruses might actually derive from the host's genomic DNA.
+
+-   **EVE discovery:** EPV sequences can serve as 'probes' for in silico genome screening, aiding in the discovery of novel endogenous viral elements.
 
 ### What the Parvovirus-GLUE EVE Extension Offers:
 
 * * * * * 
 
-The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-EVE)** project is designed to provide a comprehensive and accessible resource for the analysis of EPV sequences. Key features include:
+The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-EVE)** project is a comprehensive and user-friendly resource for analyzing EPV sequences. Key features include:
 
-- **GLUE Framework Integration:** As part of the Parvovirus-GLUE project, the information contained in this repository can be accessed via GLUE's command layer, minimizing the need for labor-intensive pre-processing and enabling streamlined workflows.
+-   **GLUE Framework Integration:** As part of the Parvovirus-GLUE project, all EPV information can be accessed via GLUE's command layer, eliminating the need for time-consuming pre-processing and enabling streamlined workflows.
 
-- **Standardized Nomenclature:** A structured **[naming system](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Nomenclature)** for EPV loci to ensure clarity and interoperability across studies.
-  
-- **Genomic Mapping:** A detailed map showing the precise genomic locations of all known EPV loci in published whole genome sequence assemblies, aiding in comparative genomic studies. We include upstream and downstream flanking genes. Additionally, where ortholog allows minimum age estimation we provide these dates, as well as alignments of orthologs.
+-   **Standardized Nomenclature:** A well-structured **[naming system](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Paleovirus-Nomenclature)** for EPV loci ensures clarity and facilitates interoperability across studies.
 
-- **Paleovirus Consensus Genomes:** Annotated consensus genomes for the ancient parvoviruses that gave rise to the EPVs, offering a reconstructed view of these viral ancestors.
+-   **Genomic Mapping:** Detailed maps of the precise genomic locations of all known EPV loci in published whole genome sequences, including flanking upstream and downstream genes. Where orthology permits, minimum age estimates for EPVs are provided, along with alignments of orthologous sequences.
 
-- **Sequence Alignments:** Pre-aligned EPV sequences and modern parvovirus genomes to facilitate comparative analysis.
+-   **Paleovirus Consensus Genomes:** Annotated consensus genomes reconstruct the ancient parvoviruses that gave rise to EPVs, offering a glimpse into these viral ancestors.
 
-- **Evolutionary Phylogenies:** Phylogenetic trees illustrating the evolutionary relationships between EPV sequences and extant parvoviruses, shedding light on the long-term co-evolution of these viruses with their hosts.
+-   **Sequence Alignments:** Pre-aligned EPV sequences alongside modern parvovirus genomes to aid in comparative analyses.
+
+-   **Evolutionary Phylogenies:** Phylogenetic trees that illustrate the evolutionary relationships between EPV sequences and extant parvoviruses, shedding light on the long-term co-evolution of parvoviruses with their hosts.
 
 * * * * * 
