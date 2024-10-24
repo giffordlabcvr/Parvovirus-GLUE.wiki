@@ -4,7 +4,10 @@ Originally discovered as contaminants of adenovirus preparations, and despite de
 
 Importantly, despite its non-primate origin, recombinant AAV-5 vectors have been successfully produced, demonstrating the versatility of ‘trans-encapsidating’ AAV-2 vector genomes with heterologous AAV capsids.
 
+## Hypothesis of Origin
+
 ![Possible modes of AAV-5 Transmission](./images/aav5-hypotheses.png).
 
+> Schematic diagram showing possible modes through which AAV-5 infections of humans might occur. 
 
 * * * * *
