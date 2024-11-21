@@ -1,6 +1,4 @@
-### Overview
-
-* * * * *
+## Overview
 
 Users and client systems interact with the GLUE database and its bioinformatics functionality via the **[Command Layer](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Interacting-with-Projects)**.
 
@@ -8,9 +6,12 @@ Further GLUE command functionality is available via **[[Modules]]**, which provi
 
 Users may also create project-specific functionality via the **[Scripting Layer](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Scripting-Layer)**.
 
-### Core GLUE Commands
+<br> 
 
 * * * * *
+
+## Core GLUE Commands
+
 
 The core set of GLUE commands supports operations such as:
 
@@ -19,9 +20,11 @@ The core set of GLUE commands supports operations such as:
 -   Calculating frequencies of amino acid residues within specific sequences
 -   Scanning sequences for specific nucleotide or amino acid patterns
 
-### Module-Based Functionality
+<br> 
 
 * * * * *
+
+## Module-Based Functionality
 
 GLUE’s extensive module-based functionality includes:
 
@@ -33,13 +36,17 @@ GLUE’s extensive module-based functionality includes:
 
 Modules also **provide interfaces to bioinformatics tools** such as BLAST, RAxML, and MAFFT, allowing users to integrate these tools into their GLUE workflows.
 
-### Scripting Layer
+<br> 
 
 * * * * *
+
+## Scripting Layer
 
 The GLUE **[[scripting layer]]** adds another way to use GLUE functionality. It allows you to add custom logic to your GLUE projects in the form of JavaScript programs. These programs run within the GLUE engine. They may run GLUE commands in the context of other computations. They can also be encapsulated within modules, allowing your custom logic to be invoked from other parts of the project. The main uses of the scripting layer are:
 
 -   To execute a step in your project build. Using the scripting layer here means the build can use more complex, dynamic logic.
 -   To perform some analysis of project data. The scripting layer may access any part of the GLUE project, using any GLUE command, so it can be used to execute code associated with a research question.
+
+<br> 
 
 * * * * *
