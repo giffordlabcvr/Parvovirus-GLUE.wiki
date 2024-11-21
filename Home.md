@@ -10,6 +10,9 @@ Parvoviruses are a diverse group of small DNA viruses that infect a very wide ra
 
 This resource leverages the **[GLUE](https://github.com/giffordlabcvr/gluetools )** software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Parvovirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
+<br>
+
+* * * * *
 
 ### Key Features
 
