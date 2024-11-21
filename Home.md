@@ -2,8 +2,6 @@
 
 Welcome to the **Parvovirus-GLUE** User Guide!
 
-## Project Overview
-
 <img src="images/dependoparvovirus-black1.png" align="right" alt="" width="220"/>
 
 **Parvovirus-GLUE** is a specialized resource designed to support comparative analysis of **[parvovirus](https://ictv.global/report/chapter/parvoviridae/parvoviridae)** genomes.
