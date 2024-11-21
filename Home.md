@@ -2,9 +2,7 @@
 
 Welcome to the **Parvovirus-GLUE** User Guide!
 
-### Project Overview
-
-* * * * *
+## Project Overview
 
 <img src="images/dependoparvovirus-black1.png" align="right" alt="" width="220"/>
 
@@ -14,9 +12,9 @@ Parvoviruses are a diverse group of small DNA viruses that infect a very wide ra
 
 This resource leverages the **[GLUE](https://github.com/giffordlabcvr/gluetools )** software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Parvovirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
+
 ### Key Features
 
-* * * * *
 
 1.  **Comprehensive Genomic Database**: Parvovirus-GLUE integrates a curated collection of parvovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
 
@@ -31,9 +29,12 @@ This resource leverages the **[GLUE](https://github.com/giffordlabcvr/gluetools 
 5.  **Efficient and Reproducible Data Management**: Parvovirus-GLUE enhances efficiency through the reuse of high-value data items, such as multiple sequence alignments, while ensuring reproducibility by providing a platform for sharing standardized analyses.
 
 
-### Getting Started
+<br>
 
 * * * * *
+
+## Getting Started
+
 
 To begin using Parvovirus-GLUE for comparative genomic analysis, follow these steps:
 
