@@ -14,7 +14,7 @@ This resource leverages the **[GLUE](https://github.com/giffordlabcvr/gluetools 
 
 * * * * *
 
-### Key Features
+## Key Features
 
 
 1.  **Comprehensive Genomic Database**: Parvovirus-GLUE integrates a curated collection of parvovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
