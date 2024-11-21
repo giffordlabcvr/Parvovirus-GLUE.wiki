@@ -1,6 +1,4 @@
-### Contents
-
-* * * * *
+## Contents
 
 - [Overview](#Overview)
 - [Advances in Parvovirus Discovery](#advances-in-parvovirus-discovery)
@@ -8,10 +6,11 @@
 - [Parvovirus-GLUE and Comparative Genomics](#parvovirus-glue-and-comparative-genomics)
 - [Supporting Open Science and Collaboration](#supporting-open-science-and-collaboration)
 
-### Overview
+<br> 
 
 * * * * *
 
+## Overview
 
 **Parvovirus-GLUE**  is a specialized resource designed to facilitate comparative analysis of [parvovirus](https://www.sciencedirect.com/science/article/pii/S0065352718300575) genomes, built within the **GLUE** software framework.
 
@@ -23,9 +22,11 @@ Beyond their role as pathogens, parvoviruses are also **next-generation therapeu
 
 The **GLUE** software framework provides an extensible platform for implementing comparative genomic analysis of viruses in an efficient, standardised and reproducible way. GLUE projects not only integrate key data items such as sequences, alignments, and genome feature annotations, but also establish complex semantic links between these data items using a relational database. This structure prepares sequences and their associated data for computational analysis, minimizing the need for labor-intensive pre-processing and enabling streamlined workflows.
 
-### Advances in Parvovirus Discovery 
+<br> 
 
 * * * * *
+
+## Advances in Parvovirus Discovery 
 
 In recent years, high-throughput sequencing and new metagenomic methods have led to the discovery of **numerous novel parvovirus species**. Furthermore, progress in whole genome sequencing (WGS) has revealed that DNA sequences derived from parvoviruses commonly occur in animal  genomes as **endogenous viral elements**. 
 
@@ -38,9 +39,11 @@ In recent years, high-throughput sequencing and new metagenomic methods have led
 
 The abundance of sequence data from a diverse array of parvovirus species offers unparalleled opportunities to employ comparative approaches for exploring parvovirus biology. 
 
-### Comparative Genomics and Parvovirus Research
+<br> 
 
 * * * * *
+
+## Comparative Genomics and Parvovirus Research
 
 **Comparative genomics** is a powerful approach for understanding the diversity, evolution, and functional biology of viruses.
 By comparing parvovirus genomes, researchers can gain insights into evolutionary history, host-virus interactions, and mechanisms of pathogenicity.
@@ -63,9 +66,11 @@ By comparing parvovirus genomes, researchers can gain insights into evolutionary
 
 9. **Paleovirology**: EVEs provide a historical record of past infections. Comparisons of EVEs and virus genomes can reveal ancient viral genomes, revealing long-term viral evolution.
 
-### Parvovirus-GLUE and Comparative Genomics
+<br> 
 
 * * * * *
+
+### Parvovirus-GLUE and Comparative Genomics
 
 Parvovirus-GLUE is designed to support large-scale comparative genomic analyses by providing standardized datasets and flexible analysis tools. These tools enable researchers to investigate parvovirus diversity, evolution, and biology across various species and strains. Key features include:
 
@@ -87,9 +92,11 @@ Parvovirus-GLUE is designed to support large-scale comparative genomic analyses 
 
 By offering these features, Parvovirus-GLUE provides researchers with the tools needed to address a wide range of comparative genomics questions, from evolutionary studies to epidemiological tracking, all within a unified and flexible framework.
 
-### Supporting Open Science and Collaboration
+<br> 
 
 * * * * *
+
+### Supporting Open Science and Collaboration
 
 Parvovirus-GLUE addresses the challenges of low reproducibility and re-use in genomic research by providing an open, extensible resource for parvovirus and endogenous parvovirus (EPV) data. This resource is built upon a relational database framework, which preserves the semantic relationships between various data items, including:
 
@@ -103,5 +110,7 @@ This structured approach ensures that all data elements remain interconnected an
 
 By hosting Parvovirus-GLUE on an online version control system (GitHub), we create a platform for collaborative efforts in mapping the diversity of parvoviruses and EPVs. This setup also facilitates broader utilization of evolution-related knowledge within the research community, promoting knowledge sharing and advancing parvovirus research.
 
+<br> 
 
 * * * * *
+
