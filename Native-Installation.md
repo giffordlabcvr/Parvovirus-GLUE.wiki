@@ -1,6 +1,4 @@
-### Steps to Installing Parvovirus-GLUE
-
-* * * * *
+## Steps to Installing Parvovirus-GLUE
 
 1. **Install GLUE Software Framework**: If you haven't already installed native GLUE, do so by following the [native installation instructions](http://glue-tools.cvr.gla.ac.uk/#/installation) on the GLUE website.
 
@@ -8,9 +6,11 @@
 
 3. **Load or build the project**  The project can be installed by loading a prebuilt version, or via a local build process. The prebuilt database allows for quick setup, while the local build process allows for more customization.
 
-### Loading the Prebuilt Project 
+<br>
 
 * * * * *
+
+## Loading the Prebuilt Project 
 
 A prebuilt version of the Parvovirus-GLUE database is available in the repository, so you don’t need to build it locally. To load this database into your local MySQL system, use the following commands, adjusting to match your MySQL installation:
 
@@ -35,9 +35,11 @@ Mode path: /
 GLUE> 
 ```
 
-### Local Build Option 
+<br>
 
 * * * * *
+
+## Local Build Option 
 
 If you prefer to build the project locally from scratch, follow these steps:
 
@@ -59,5 +61,7 @@ If you prefer to build the project locally from scratch, follow these steps:
 Mode path: /
 GLUE> run file buildGenusLevelProjects.glue
 ```
+
+<br>
 
 * * * * *
