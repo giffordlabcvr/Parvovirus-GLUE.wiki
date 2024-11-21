@@ -70,7 +70,7 @@ By comparing parvovirus genomes, researchers can gain insights into evolutionary
 
 * * * * *
 
-### Parvovirus-GLUE and Comparative Genomics
+## Parvovirus-GLUE and Comparative Genomics
 
 Parvovirus-GLUE is designed to support large-scale comparative genomic analyses by providing standardized datasets and flexible analysis tools. These tools enable researchers to investigate parvovirus diversity, evolution, and biology across various species and strains. Key features include:
 
@@ -96,7 +96,7 @@ By offering these features, Parvovirus-GLUE provides researchers with the tools 
 
 * * * * *
 
-### Supporting Open Science and Collaboration
+## Supporting Open Science and Collaboration
 
 Parvovirus-GLUE addresses the challenges of low reproducibility and re-use in genomic research by providing an open, extensible resource for parvovirus and endogenous parvovirus (EPV) data. This resource is built upon a relational database framework, which preserves the semantic relationships between various data items, including:
 
