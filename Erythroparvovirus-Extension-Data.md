@@ -22,6 +22,9 @@ Tabular data summarising erythroparvovirus species reference sequences can be fo
 
 Multiple sequence alignments (MSAs) spanning complete erythroparvovirus genomes can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/alignments/internal/genus/parvovirinae/erythro/erythro-genome.aln.fna)**.
 
+
+* * * * *
+
 ### Phylogenies
 
 * **[Rep 78 tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/trees/genus-level/erythro-root-rep78.export_nucs-MidpointRerooted.tree.pdf)**
