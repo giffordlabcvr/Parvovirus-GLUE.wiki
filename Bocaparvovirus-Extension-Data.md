@@ -1,6 +1,4 @@
-### Background
-
-* * * * *
+## Background
 
 Bocaparvoviruses infect a variety of mammalian hosts, including humans, and have drawn attention for their potential roles in animal and human disease.
 
@@ -11,12 +9,15 @@ Species belonging to the *Bocaparvovirus* genus have also been detected in carni
 Bocaviruses package an approximately 10% larger genome than AAVs, which may offer advantages for certain gene theapeutic platforms. HBoV1 is valued as a gene therapy vector because it has a specific tropism for the apical side of polarized human airway epithelial cells. This makes it an attractive therapeutic option for treating diseases such as cystic fibrosis.
 
 
-### Reference Sequences
-
 * * * * *
+
+
+## Reference Sequences
+
 
 Tabular data summarising bocaparvovirus species reference sequences can be found **[here](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/tabular/genus/boca-refseqs-side-data.tsv)**.
 
+* * * * *
 ### Multiple Sequence Alignments
 
 * * * * *
