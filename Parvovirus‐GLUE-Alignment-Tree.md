@@ -1,7 +1,5 @@
 ### Alignments Included in Parvovirus-GLUE
 
-* * * * * 
-
 Multiple sequence alignments (MSAs) in the Parvovirus-GLUE core project include:
 
 1. A [**root**](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/alignments/root/parvo-ns-root.aln.fna) alignment constructed to represent homology between the two largest subgroupings in the *Parvoviridae*.
@@ -10,9 +8,9 @@ Multiple sequence alignments (MSAs) in the Parvovirus-GLUE core project include:
 
 Please note that the repository also contains [**genus-level**](https://github.com/giffordlabcvr/Parvovirus-GLUE/tree/master/alignments/internal/genus/) alignments constructed to represent proposed homologies between the genomes of representative members of specific parvovirus genera. These are imported when genus-level extensions are added to the core project.
 
-### The Alignment Tree in Parvovirus-GLUE
-
 * * * * * 
+
+### The Alignment Tree in Parvovirus-GLUE
 
 Parvovirus-GLUE makes use of GLUE's **[constrained alignment tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Alignment-Tree)** data structure.
 
