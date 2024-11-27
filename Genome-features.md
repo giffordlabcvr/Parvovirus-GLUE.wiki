@@ -13,7 +13,9 @@ The data items included in the core project are:
 ## Genome Features
 
 
-* * * * ***Parvovirus-GLUE** defines a [standard set of genome features](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoFeatures.glue) for parvoviruses and [defines the locations](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue) of these genome features on [genus master reference sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Reference-Sequences). 
+* * * * *
+
+Parvovirus-GLUE** defines a [standard set of genome features](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoFeatures.glue) for parvoviruses and [defines the locations](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue) of these genome features on [genus master reference sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Reference-Sequences). 
 
 Parvoviruses have linear, single-stranded DNA genomes ~5 kilobases (kb) in length. They are typically very compact and generally exhibit the same basic genetic organisation comprising two major gene cassettes, one (**Rep/NS**) that encodes the non-structural proteins, and another (**Cap/VP**) that encodes the structural coat proteins of the virion.
 
