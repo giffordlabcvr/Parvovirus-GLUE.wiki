@@ -10,7 +10,7 @@ The data items included in the core project are:
 
 
 
-## Genom Features
+## Genome Features
 
 
 * * * * ***Parvovirus-GLUE** defines a [standard set of genome features](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoFeatures.glue) for parvoviruses and [defines the locations](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue) of these genome features on [genus master reference sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Reference-Sequences). 
