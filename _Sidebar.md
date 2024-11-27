@@ -24,10 +24,7 @@
 4. **[[Sequence Data]]**
 5. **[Alignments](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Parvovirus%E2%80%90GLUE-Alignment-Tree)**
 6. **[Project Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Parvovirus%E2%80%90GLUE-Alignment-Tree)**
-
-## Usage
-
-1. **[Interacting with Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Interacting-With-Projects)**
+7. **[Interacting with Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Interacting-With-Projects)**
 
 ## Genus-Level Extensions
 
