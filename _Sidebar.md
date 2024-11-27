@@ -13,9 +13,8 @@
 
 1. **[Schema Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Project-Schema-Extensions)**
 2. **[[Project Data]]**
-3. **[[Sequence Data]]**
-6. **[Project Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Parvovirus%E2%80%90GLUE-Alignment-Tree)**
-7. **[Interacting with Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Interacting-With-Projects)**
+3. **[Project Extensions](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Parvovirus%E2%80%90GLUE-Alignment-Tree)**
+4. **[Interacting with Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Interacting-With-Projects)**
 
 ## Genus-Level Extensions
 
