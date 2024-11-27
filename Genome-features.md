@@ -9,11 +9,11 @@ The data items included in the core project are:
 3. A **[hierarchically arranged set of multiple sequence alignments](#Alignment-Tree)** representing sequence homology among parvovirus reference sequences.
 
 
+* * * * *
 
 ## Genome Features
 
 
-* * * * *
 
 Parvovirus-GLUE** defines a [standard set of genome features](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoFeatures.glue) for parvoviruses and [defines the locations](https://github.com/giffordlabcvr/Parvovirus-GLUE/blob/master/glue/build/core/parvoExplicitRefseqFeatureLocations.glue) of these genome features on [genus master reference sequences](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Reference-Sequences). 
 
