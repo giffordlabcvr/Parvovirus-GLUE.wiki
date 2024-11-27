@@ -100,10 +100,10 @@ The working directory for the `gluetools` container defaults to the example proj
 --workdir /opt/gluetools/projects/my_glue_project
 ```
 
-For example, to create a working directory for a dengue project:
+For example, to create a working directory for a parvovirus project:
 
 ```
-docker run --rm -it --name gluetools --volume /path/to/file/:/opt/dengue --workdir /opt/dengue --link gluetools-mysql cvrbioinformatics/gluetools:latest
+docker run --rm -it --name gluetools --volume /path/to/file/:/opt/parvovirus --workdir /opt/parvovirus --link gluetools-mysql cvrbioinformatics/gluetools:latest
 ```
 
 When using this setup, the GLUE shell will use the specified working directory:
@@ -117,7 +117,7 @@ are welcome to redistribute it under certain conditions. For details see
 GNU Affero General Public License v3: http://www.gnu.org/licenses/
 
 Mode path: /
-Option load-save-path: /opt/dengue
+Option load-save-path: /opt/parvovirus
 ```
 
 * * * * * 
