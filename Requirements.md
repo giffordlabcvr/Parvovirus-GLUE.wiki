@@ -24,7 +24,7 @@ Several GLUE functions also require integration of external software including *
 
 ## Example Project
 
-If using GLUE for the first time, it is also recommended to build the **[example project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject)** to become familiar with the GLUE environment and the structure of data within a project. Details of how to access and build the example project can be found in the GLUE User Guide:
+If using GLUE for the first time, it is also recommended to build the **[example project](https://github.com/giffordlabcvr/gluetools/wiki/Example-GLUE-Project)** to become familiar with the GLUE environment and the structure of data within a project. Details of how to access and build the example project can be found in the GLUE User Guide:
 
 <br> 
 
