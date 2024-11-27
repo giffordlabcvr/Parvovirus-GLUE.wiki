@@ -1,3 +1,5 @@
+# Parvovirus-GLUE
+
 ## Overview & Installation
 
 1. **[Home](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki)**
@@ -6,15 +8,6 @@
 4. **[Native Installation](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Native-Installation)**
 5. **[Docker Installation](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Docker-Installation)**
 6. **[Usage Overview](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Usage-Overview)**
-
-## GLUE Concepts
-
-1. **[Project Data Model](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Core-Schema)**
-2. **[[Command Layer]]**
-3. **[[Modules]]**
-4. **[Alignment Tree](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Alignment-Tree)**
-5. **[[Variations]]**
-6. **[[Scripting Layer]]**
 
 ## Parvovirus Core Project
 
@@ -49,12 +42,32 @@
 7. **[Nomenclature](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Nomenclature)**
 8. **[Phylogenies](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/EVE-Phylogenies)**
 
-## Reference
+* * * * *
+
+# The GLUE Framework
+
+## User Guide
+
+1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/gluetools/wiki/Schema-Extensions)**
+3. **[Modules](https://github.com/giffordlabcvr/gluetools/wiki/Modules)**
+4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees)**
+5. **[Variations](https://github.com/giffordlabcvr/gluetools/wiki/Variations)**
+6. **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**
+7. **[Freemarker Templates](https://github.com/giffordlabcvr/gluetools/wiki/Freemarker-Templates)**
+
+## Command Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
 3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
-4. **[Related Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Related-Publications)**
-5. **[ICTV *Parvoviridae*](https://ictv.global/report/chapter/parvoviridae/parvoviridae)**
+
+
+* * * * *
+
+# Related
+
+1. **[Related Publications](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki/Related-Publications)**
+2. **[ICTV *Parvoviridae*](https://ictv.global/report/chapter/parvoviridae/parvoviridae)**
 
 * * * * *
