@@ -1,4 +1,4 @@
-## EVE Sequence Data
+## EVE Sequences
 
 EVE sequences were recovered from whole genome sequence (WGS) assemblies via **database-integrated genome screening (DIGS)** using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/).
 
