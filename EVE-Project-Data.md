@@ -39,8 +39,11 @@ Consensus/reference nucleotide sequences (FASTA format) for EPV loci can be foun
 4. [Protoparvoviruses](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/sources/genus/proto/fasta-refseqs-proto-epv)
 5. [Ichthamaparvoviruses](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/blob/master/sources/genus/ichthama/fasta-refseqs-ichthama-epv)
 
+<br>
 
 * * * * *
+
+## EPV Nomenclature
 
 We have applied a systematic approach to naming EPVs, following a convention developed for [**endogenous retroviruses (ERVs)**](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1). Each element was assigned a unique identifier (ID) constructed from a defined set of components.
 
