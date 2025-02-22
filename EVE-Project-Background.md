@@ -18,7 +18,9 @@ EPVs offer a unique window into the long-term interactions between parvoviruses 
 
 * * * * * 
 
-The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-EVE)** project is a comprehensive and user-friendly resource for analyzing EPV sequences. Key features include:
+The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-EVE)** project collates EPV sequence data and provides a framework for comparative analysis of these data.
+
+Key features include:
 
 -   **GLUE Framework Integration:** As part of the Parvovirus-GLUE project, all EPV information can be accessed via GLUE's command layer, eliminating the need for time-consuming pre-processing and enabling streamlined workflows.
 
@@ -26,7 +28,7 @@ The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-E
 
 -   **Genomic Mapping:** Detailed maps of the precise genomic locations of all known EPV loci in published whole genome sequences, including flanking upstream and downstream genes. Where orthology permits, minimum age estimates for EPVs are provided, along with alignments of orthologous sequences.
 
--   **Paleovirus Consensus Genomes:** Annotated consensus genomes reconstruct the ancient parvoviruses that gave rise to EPVs, offering a glimpse into these viral ancestors.
+-   **Paleovirus Consensus Genomes:** Annotated consensus genomes reconstruct the genome sequences of ancient parvoviruses that gave rise to EPVs.
 
 -   **Sequence Alignments:** Pre-aligned EPV sequences alongside modern parvovirus genomes to aid in comparative analyses.
 
