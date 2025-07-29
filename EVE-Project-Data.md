@@ -75,9 +75,7 @@ This nomenclature enables consistent identification and comparison of EPVs acros
 
 * * * * *
 
-### EPV and Parvovirus Alignments
-
-* * * * *
+## EPV and Parvovirus Alignments
 
 The **Parvovirus-GLUE-EVE** project includes a comprehensive set of curated multiple sequence alignments to support the analysis of endogenous parvoviral elements (EPVs) in relation to modern parvoviruses. These alignments are organized into thematic subdirectories under the top-level [`alignments`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments) directory and serve different analytical purposes:
 
