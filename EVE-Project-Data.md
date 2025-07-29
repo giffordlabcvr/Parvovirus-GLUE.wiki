@@ -91,7 +91,7 @@ Alignments of **orthologous EPV loci** recovered from the genomes of related hos
 
 -   Assess post-insertional mutation patterns.
 
-Each file corresponds to a named EPV locus. Note that flanking host sequences (where available) have been removed.
+Each file corresponds to a named EPV locus. Please note that flanking host sequences (where available) will have been removed.
 
 #### 2\. [`internal/genus`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/internal/genus)
 
