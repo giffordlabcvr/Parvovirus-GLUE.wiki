@@ -123,7 +123,7 @@ Fine-grained alignments of **individual EPV loci or small EPV groups**, typicall
 
 #### 6\. [`root`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/root)
 
-Alignments of **conserved parvovirus regions** across diverse genera, used for generating **rooted reference trees** of parvoviral diversity. Versions including EPVs are available (`*-root+eves.aln.fna`) to place EPVs in a broader evolutionary framework.
+Alignments of **conserved parvovirus regions** across entire subfamilies, used for inferring relationships between genera. Versions including EPVs are available (`*-root+eves.aln.fna`) to place EPVs in a broader evolutionary framework.
 
 #### 7\. [`tree`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/tree)
 
