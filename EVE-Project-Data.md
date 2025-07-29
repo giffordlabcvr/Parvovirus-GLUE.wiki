@@ -43,7 +43,7 @@ Consensus/reference nucleotide sequences (FASTA format) for EPV loci can be foun
 
 * * * * *
 
-**EPV Nomenclature**
+## EPV Nomenclature
 
 We applied a systematic nomenclature to name endogenous parvoviral elements (EPVs), following a convention originally developed for endogenous retroviruses (ERVs). Each EPV was assigned a unique identifier (ID) composed of defined components:
 
