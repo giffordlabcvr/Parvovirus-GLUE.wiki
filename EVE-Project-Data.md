@@ -75,7 +75,7 @@ This nomenclature enables consistent identification and comparison of EPVs acros
 
 * * * * *
 
-## EPV and EPV-Parvovirus Phylogenies
+## Phylogenies
 
 We used GLUE to implement an automated process for deriving midpoint rooted, annotated trees from the EPV-containing alignments included in our project, to reconstruct the evolutionary relationships between EPVs and related viruses.
 
