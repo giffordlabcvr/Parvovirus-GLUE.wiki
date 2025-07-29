@@ -50,7 +50,7 @@ We applied a systematic nomenclature to name endogenous parvoviral elements (EPV
 ![EPV Nomenclature](./images/epv-nomenclature.png)
 
 
-1.  **Prefix**: The classifier `EPV` (endogenous parvovirus element).
+1.  **Prefix**: The classifier `EPV` (endogenous parvoviral element).
 
 2.  **Taxon and Insertion ID**: A composite of:
 
