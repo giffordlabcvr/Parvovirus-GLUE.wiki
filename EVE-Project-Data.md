@@ -75,6 +75,68 @@ This nomenclature enables consistent identification and comparison of EPVs acros
 
 * * * * *
 
+### EPV and Parvovirus Alignments
+
+* * * * *
+
+The **Parvovirus-GLUE-EVE** project includes a comprehensive set of curated multiple sequence alignments to support the analysis of endogenous parvoviral elements (EPVs) in relation to modern parvoviruses. These alignments are organized into thematic subdirectories under the top-level [`alignments`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments) directory and serve different analytical purposes:
+
+#### 1\. [`export/eve-orthologs`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/export/eve-orthologs)
+
+Alignments of **orthologous EPV loci** recovered from the genomes of related host species. These alignments allow comparative analysis of EPV insertions to:
+
+-   Estimate minimum ages based on host divergence times.
+
+-   Explore conservation of insertion sites.
+
+-   Assess post-insertional mutation patterns.
+
+Each file corresponds to a named EPV locus and includes flanking host sequences where available.
+
+#### 2\. [`internal/genus`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/internal/genus)
+
+Genus-level alignments of **extant parvoviruses** and associated EPV sequences. These files support reconstruction of ancient parvoviral genome features and taxonomic placement of EPVs.
+
+Each genus directory (e.g., `dependo`, `proto`, `ichthama`) includes:
+
+-   `*-genome.aln.fna`: Alignments of extant viral genomes.
+
+-   `*-genome+eves.aln.fna`: Alignments combining viral genomes with associated EPVs.
+
+#### 3\. [`internal/cross-genus`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/internal/cross-genus)
+
+Alignments spanning **multiple parvovirus genera**, useful for investigating deep evolutionary relationships and potential recombination or gene transfer across subfamilies.
+
+#### 4\. [`internal/subfamily`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/internal/subfamily)
+
+Higher-level alignments at the **subfamily level**, combining both EPVs and exogenous viruses to support broad phylogenetic analyses.
+
+#### 5\. [`tips`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/tips)
+
+Fine-grained alignments of **individual EPV loci or small EPV groups**, typically aligned to closely related parvovirus references. These are used to:
+
+-   Examine local sequence context.
+
+-   Evaluate classification accuracy.
+
+-   Generate locus-specific phylogenies.
+
+#### 6\. [`root`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/root)
+
+Alignments of **conserved parvovirus regions** across diverse genera, used for generating **rooted reference trees** of parvoviral diversity. Versions including EPVs are available (`*-root+eves.aln.fna`) to place EPVs in a broader evolutionary framework.
+
+#### 7\. [`tree`](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE/tree/main/alignments/tree)
+
+Partitioned alignments (e.g., **Rep78**, **VP1**) used for constructing **phylogenetic trees** of parvoviruses and EPVs. These alignments are the foundation for the evolutionary inferences made throughout the resource.
+
+
+
+<br>
+
+* * * * *
+
+
+
 ## Phylogenies
 
 We used GLUE to implement an automated process for deriving midpoint rooted, annotated trees from the EPV-containing alignments included in our project, to reconstruct the evolutionary relationships between EPVs and related viruses.
