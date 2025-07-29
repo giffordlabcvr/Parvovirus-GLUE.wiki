@@ -1,6 +1,6 @@
-## EVE Sequences
+## Endogenous Parvoviral Element (EPV) Sequences
 
-EVE sequences were recovered from whole genome sequence (WGS) assemblies via **database-integrated genome screening (DIGS)** using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/).
+The sequences of EPVs were recovered from whole genome sequence (WGS) assemblies via **database-integrated genome screening (DIGS)** using the [**DIGS tool**](https://giffordlabcvr.github.io/DIGS-tool/).
 
 All data pertaining to this screen are included in this repository.
 
