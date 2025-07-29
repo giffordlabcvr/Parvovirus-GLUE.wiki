@@ -18,7 +18,7 @@ EPVs offer a unique window into the long-term interactions between parvoviruses 
 
 * * * * * 
 
-The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvoviridae-GLUE-EVE)** project collates EPV sequence data and provides a framework for comparative analysis of these data.
+The **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)** project collates EPV sequence data and provides a framework for comparative analysis of these data.
 
 Key features include:
 
